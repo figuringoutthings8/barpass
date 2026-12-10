@@ -1,0 +1,212 @@
+import type { Country, CountryCode } from '../types'
+
+const query = encodeURIComponent('bartender OR mixologist OR "bar manager" OR "bar supervisor"')
+const sponsoredQuery = encodeURIComponent('bartender OR mixologist OR "bar manager" OR "bar supervisor" "visa sponsorship" OR "work permit" OR relocation')
+
+export const countries: Country[] = [
+  {
+    code: 'ie', name: 'Ireland', flag: '🇮🇪', priority: 1, currency: 'EUR', language: 'English',
+    marketNote: 'Strong demand for experienced bartenders and bar managers in Dublin, Cork and Galway. Look for General Employment Permits or Critical Skills sponsorship.',
+    boards: [
+      { name: 'IrishJobs.ie', url: `https://www.irishjobs.ie/jobs?keywords=${sponsoredQuery}`, description: 'Leading Irish job portal for bar management and venue roles.' },
+      { name: 'Jobs.ie', url: `https://www.jobs.ie/Jobs.aspx?Keywords=${sponsoredQuery}`, description: 'Broad coverage of Dublin and regional Irish bar vacancies.' },
+      { name: 'Indeed IE', url: `https://ie.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Excellent for pub, hotel lounge and cocktail venue listings.' },
+      { name: 'ApplyWave IE', url: `https://applywave.app/visa-sponsorship-jobs/ie?search=Bartender`, description: 'Roles cross-referenced with Irish employer registers.' },
+    ],
+    visaTitle: 'General Employment Permit / Critical Skills Permit',
+    visaSummary: 'An Irish employer applies for a work permit on your behalf. Bar Managers and Senior Mixologists qualify under General Employment Permits with an eligible salary.',
+    visaSteps: [
+      'Confirm the legal employer name, registration (CRO/Tax ID) and location in Ireland.',
+      'Ask whether the employer will sponsor your General Employment Permit (minimum €34,000 salary requirement) or Critical Skills permit.',
+      'Ensure the employer conducts a Labour Market Needs Test (LMT) if required for the role.',
+      'Get written agreement on permit fee coverage (€1,000 fee is often employer-paid), flights, and temporary accommodation.',
+      'Submit your employment permit application with the Department of Enterprise, Trade and Employment (DETE) before traveling.',
+    ],
+    visaCaveat: 'Standard entry-level bar roles must meet minimum salary thresholds to qualify for a permit. Bar management and senior mixologist positions have higher approval rates.',
+    officialUrl: 'https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/',
+  },
+  {
+    code: 'uk', name: 'United Kingdom', flag: '🇬🇧', priority: 1, currency: 'GBP', language: 'English',
+    marketNote: 'Major hotel bars, cocktail lounges and group operators hold Home Office Sponsor Licences for Skilled Worker Visas (SOC 5436/5434).',
+    boards: [
+      { name: 'Reed UK', url: `https://www.reed.co.uk/jobs?keywords=${sponsoredQuery}`, description: 'Major UK portal with head bartender and bar manager vacancies.' },
+      { name: 'Caterer.com', url: `https://www.caterer.com/jobs?keywords=${sponsoredQuery}`, description: 'The UK’s dedicated hospitality job board for premium bar roles.' },
+      { name: 'Indeed UK', url: `https://uk.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Widely used for London and UK-wide cocktail lounge positions.' },
+      { name: 'ApplyWave UK', url: `https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender`, description: 'Roles cross-referenced with Home Office sponsor licence registers.' },
+    ],
+    visaTitle: 'Skilled Worker Visa (Sponsor Licence required)',
+    visaSummary: 'To sponsor non-UK nationals, the employer must hold a Home Office Licensed Sponsor status and assign a Certificate of Sponsorship (CoS).',
+    visaSteps: [
+      'Verify that the UK employer appears on the official Register of Licensed Sponsors.',
+      'Confirm the role meets the Skilled Worker salary threshold (SOC 5436 / 5434 or relevant code).',
+      'Obtain a Certificate of Sponsorship (CoS) from the employer.',
+      'Confirm written coverage of visa fees, Immigration Health Surcharge (IHS), relocation, and initial housing allowance.',
+      'Apply online for your UK Skilled Worker Visa and complete biometric enrolment.',
+    ],
+    visaCaveat: 'The employer MUST be on the Home Office licensed sponsor list. Check whether the company provides CoS allocation for bar positions.',
+    officialUrl: 'https://www.gov.uk/skilled-worker-visa',
+  },
+  {
+    code: 'nz', name: 'New Zealand', flag: '🇳🇿', priority: 1, currency: 'NZD', language: 'English',
+    marketNote: 'Accredited employers are the strongest starting point in Queenstown, Auckland and Wellington. Each role needs an approved Job Check.',
+    boards: [
+      { name: 'Seek NZ', url: `https://www.seek.co.nz/jobs?keywords=${sponsoredQuery}`, description: 'Largest local job board; filter by region and work type.' },
+      { name: 'Trade Me Jobs', url: `https://www.trademe.co.nz/a/jobs/search?search_string=${query}`, description: 'Strong local venue and seasonal bartender vacancies.' },
+      { name: 'Indeed NZ', url: `https://nz.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Useful for venue-level and cocktail bar listings.' },
+      { name: 'ApplyWave NZ', url: `https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender`, description: 'Roles cross-referenced with Immigration New Zealand registers.' },
+    ],
+    visaTitle: 'Accredited Employer Work Visa (AEWV)',
+    visaSummary: 'The employer must be accredited with Immigration NZ and the exact role must pass a Job Check meeting wage criteria.',
+    visaSteps: [
+      'Confirm the legal employer appears on the current accredited employer list.',
+      'Ask whether this exact role has a successful Job Check and what wage rate applies.',
+      'Get the contract, job description, pay rate, hours and venue location in writing.',
+      'Ask who pays accreditation, job check, visa, medical, police and relocation costs.',
+      'Apply for your AEWV after receiving the job check token and employment offer.',
+    ],
+    visaCaveat: 'Accreditation levels and wage requirements vary. High-volume tourist regions like Queenstown frequently hire international bartenders.',
+    officialUrl: 'https://www.immigration.govt.nz/visas/accredited-employer-work-visa/',
+  },
+  {
+    code: 'au', name: 'Australia', flag: '🇦🇺', priority: 1, currency: 'AUD', language: 'English',
+    marketNote: 'Approved sponsors and DAMA regional labour agreements offer pathways for Head Bartenders, Bar Supervisors and Mixologists.',
+    boards: [
+      { name: 'Seek AU', url: `https://www.seek.com.au/jobs?keywords=${sponsoredQuery}`, description: 'Largest Australian job board with strong venue coverage.' },
+      { name: 'Indeed AU', url: `https://au.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Good for resort, hotel lounge and entertainment group vacancies.' },
+      { name: 'Jora AU', url: `https://au.jora.com/j?q=${sponsoredQuery}`, description: 'Aggregates employer career sites and venue listings.' },
+      { name: 'ApplyWave AU', url: `https://applywave.app/visa-sponsorship-jobs/au?search=Bartender`, description: 'Roles cross-referenced with Home Affairs sponsor registers.' },
+    ],
+    visaTitle: 'Skills in Demand visa (subclass 482) / DAMA Labour Agreements',
+    visaSummary: 'An approved sponsor nominates you for an eligible occupation or under a regional Designated Area Migration Agreement (DAMA).',
+    visaSteps: [
+      'Check whether the role qualifies under Core Skills or a DAMA labour agreement (e.g. Kimberley, Gold Coast, SA DAMA).',
+      'Ask the venue whether it is an Approved Standard Business Sponsor able to issue a 482 nomination.',
+      'Confirm salary rate, English requirement, and skills assessment details.',
+      'Get written confirmation of who pays nomination, visa, medical and relocation costs.',
+      'Submit your Subclass 482 visa application after nomination approval.',
+    ],
+    visaCaveat: 'Regional DAMA agreements often provide concessions for bar managers and supervisors. Live-on resort roles often include subsidized housing.',
+    officialUrl: 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482',
+  },
+  {
+    code: 'ch', name: 'Switzerland', flag: '🇨🇭', priority: 1, currency: 'CHF', language: 'German / French / Italian',
+    marketNote: 'High-value market for luxury hotel bars and ski resort lounges. Non-EU/EFTA permits require cantonal approval.',
+    boards: [
+      { name: 'jobs.ch', url: `https://www.jobs.ch/en/jobs/?term=${sponsoredQuery}`, description: 'Major Swiss portal with luxury hotel and bar coverage.' },
+      { name: 'JobScout24', url: `https://www.jobscout24.ch/en/jobs?query=${sponsoredQuery}`, description: 'Good for resort bars and hotel groups.' },
+      { name: 'HotelCareer CH', url: `https://www.hotelcareer.ch/en/jobs/?q=${query}`, description: 'Hospitality and bar-specific roles across Switzerland.' },
+      { name: 'LinkedIn CH', url: `https://www.linkedin.com/jobs/search/?keywords=${sponsoredQuery}&location=Switzerland`, description: 'Filter for international hotel bars and cocktail lounges.' },
+    ],
+    visaTitle: 'Cantonal Work and Residence Permit',
+    visaSummary: 'EU/EFTA nationals enjoy free movement. Non-EU/EFTA nationals require employer-sponsored cantonal work authorization.',
+    visaSteps: [
+      'Confirm whether your citizenship grants EU/EFTA rights or requires a third-country permit.',
+      'Ask the venue which canton will file the permit application.',
+      'Confirm the role meets cantonal salary and local labour market priority rules.',
+      'Ask who pays permit fees, insurance, travel and temporary accommodation.',
+      'Receive formal cantonal permit approval before traveling to Switzerland.',
+    ],
+    visaCaveat: 'Swiss permit decisions are canton-specific. Premium resort groups (e.g., Verbier, Zermatt, St. Moritz) routinely assist with housing.',
+    officialUrl: 'https://www.sem.admin.ch/en/working-in-switzerlan/',
+  },
+  {
+    code: 'es', name: 'Spain', flag: '🇪🇸', priority: 2, currency: 'EUR', language: 'Spanish',
+    marketNote: 'Resort hotels, island beach clubs and luxury venues in Barcelona, Madrid and Ibiza offer seasonal and year-round bar positions.',
+    boards: [
+      { name: 'InfoJobs', url: `https://www.infojobs.net/jobsearch/search.xhtml?keyword=${sponsoredQuery}`, description: 'Major Spanish job site with cocktail and hotel bar listings.' },
+      { name: 'Indeed ES', url: `https://es.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Useful for island resorts and coastal venue vacancies.' },
+      { name: 'LinkedIn ES', url: `https://www.linkedin.com/jobs/search/?keywords=${sponsoredQuery}&location=Spain`, description: 'Filter for luxury hotel groups and beach clubs.' },
+      { name: 'HotelCareer ES', url: `https://www.hotelcareer.com/en/jobs/?q=${query}`, description: 'International hospitality and bar listings.' },
+    ],
+    visaTitle: 'Non-EU Work Permit & Residence Authorisation',
+    visaSummary: 'The employer initiates the work authorization process with the provincial immigration office.',
+    visaSteps: [
+      'Ask whether the employer handles non-EU work authorization applications.',
+      'Confirm the work contract length, social security, and salary terms.',
+      'Ask who covers visa processing fees, legal guidance, and housing assistance.',
+      'Obtain initial visa authorization before booking international travel.',
+    ],
+    visaCaveat: 'International hotel groups and luxury island resorts are best equipped to navigate Spanish work authorization.',
+    officialUrl: 'https://www.inclusion.gob.es/en/web/migraciones/trabajar-en-espana',
+  },
+  {
+    code: 'nl', name: 'Netherlands', flag: '🇳🇱', priority: 2, currency: 'EUR', language: 'Dutch / English',
+    marketNote: 'Amsterdam and Rotterdam feature world-class cocktail bars and luxury hotels with international bar teams.',
+    boards: [
+      { name: 'Nationale Vacaturebank', url: `https://www.nationalevacaturebank.nl/vacature/zoeken?query=${sponsoredQuery}`, description: 'National board with local bar and venue listings.' },
+      { name: 'Indeed NL', url: `https://nl.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Broad hotel lounge and cocktail bar coverage.' },
+      { name: 'LinkedIn NL', url: `https://www.linkedin.com/jobs/search/?keywords=${sponsoredQuery}&location=Netherlands`, description: 'Best for international hotel bars and English-speaking roles.' },
+    ],
+    visaTitle: 'Combined Permit for Work & Residence (GVVA / TWV)',
+    visaSummary: 'Employers apply for a Single Permit (GVVA) through IND for non-EU staff when local recruitment is exhausted.',
+    visaSteps: [
+      'Check if the employer is an IND Recognized Sponsor or filing a GVVA permit.',
+      'Confirm salary thresholds and English/Dutch language requirements.',
+      'Request written confirmation of permit fees, relocation allowance and housing assistance.',
+      'Wait for IND permit approval before starting work.',
+    ],
+    visaCaveat: 'Recognized sponsor status makes visa processing faster. High-end hotel bars often hire English-speaking bartenders.',
+    officialUrl: 'https://ind.nl/en/residence-permits/work',
+  },
+  {
+    code: 'fi', name: 'Finland', flag: '🇫🇮', priority: 2, currency: 'EUR', language: 'Finnish / Swedish / English',
+    marketNote: 'Lapland winter resort bars and Helsinki cocktail lounges offer seasonal and permanent bartending contracts.',
+    boards: [
+      { name: 'Oikotie', url: `https://www.oikotie.fi/tyopaikat?query=${sponsoredQuery}`, description: 'Finnish job board with Lapland resort bar listings.' },
+      { name: 'Duunitori', url: `https://duunitori.fi/tyopaikat?haku=${sponsoredQuery}`, description: 'Broad Finnish listings with regional venue filters.' },
+      { name: 'Indeed FI', url: `https://fi.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Good for hotel bars and seasonal winter venues.' },
+    ],
+    visaTitle: 'Residence Permit for an Employed Person / Seasonal Work',
+    visaSummary: 'Seasonal resort contracts use a simplified seasonal work permit, while permanent roles use an Employed Person permit.',
+    visaSteps: [
+      'Ask the employer which permit category applies to your contract.',
+      'Confirm whether staff housing is provided in winter resort areas.',
+      'Ask who covers permit fees, flights and initial arrival expenses.',
+      'Submit your application via Enter Finland before departure.',
+    ],
+    visaCaveat: 'Resort employers in Lapland commonly provide staff accommodation for seasonal bartenders.',
+    officialUrl: 'https://migri.fi/en/working-in-finland',
+  },
+  {
+    code: 'no', name: 'Norway', flag: '🇳🇴', priority: 2, currency: 'NOK', language: 'Norwegian / English',
+    marketNote: 'High wage market in Oslo, Bergen and fjord tourist destinations with strong demand for skilled bartenders.',
+    boards: [
+      { name: 'FINN.no', url: `https://www.finn.no/job/fulltime/search.html?q=${sponsoredQuery}`, description: 'Norway’s main job board for restaurant and bar vacancies.' },
+      { name: 'NAV Arbeidsplassen', url: `https://www.nav.no/arbeid/no/ledige-stillinger`, description: 'Official Norwegian public employment portal.' },
+      { name: 'Indeed NO', url: `https://no.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Useful for hotel cocktail lounges and venue groups.' },
+    ],
+    visaTitle: 'Residence Permit for Skilled Workers / Seasonal Staff',
+    visaSummary: 'Requires a concrete job offer meeting Norwegian pay and working condition regulations.',
+    visaSteps: [
+      'Confirm the wage rate meets union/collective agreement standards.',
+      'Ask whether the employer assists with UDI permit processing.',
+      'Verify who covers application fees, housing deposit and relocation.',
+      'Apply online via UDI portal after receiving the official contract.',
+    ],
+    visaCaveat: 'Norway has strict minimum wage rules for hospitality. Staff housing is frequently arranged by resort venues.',
+    officialUrl: 'https://www.udi.no/en/want-to-apply/work-immigration/',
+  },
+  {
+    code: 'se', name: 'Sweden', flag: '🇸🇪', priority: 2, currency: 'SEK', language: 'Swedish / English',
+    marketNote: 'Stockholm, Gothenburg and ski resorts feature active cocktail and hotel bar scenes with English-friendly environments.',
+    boards: [
+      { name: 'Arbetsförmedlingen', url: `https://arbetsformedlingen.se/lediga-jobb?sokord=${sponsoredQuery}`, description: 'Swedish public employment agency board.' },
+      { name: 'Indeed SE', url: `https://se.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Broad venue and cocktail lounge coverage.' },
+      { name: 'LinkedIn SE', url: `https://www.linkedin.com/jobs/search/?keywords=${sponsoredQuery}&location=Sweden`, description: 'Filter for international hotel chains and cocktail bars.' },
+    ],
+    visaTitle: 'Swedish Work Permit',
+    visaSummary: 'The employer advertises the role within EU/EFTA, offers terms meeting Swedish collective agreements, and applies to Migrationsverket.',
+    visaSteps: [
+      'Verify the job meets the minimum salary threshold and collective agreement conditions.',
+      'Confirm the employer initiates the Migrationsverket application.',
+      'Ask for written details on permit cost, insurance coverage and housing support.',
+      'Receive work permit decision before entering Sweden.',
+    ],
+    visaCaveat: 'Certified employers receive expedited processing from Migrationsverket.',
+    officialUrl: 'https://www.migrationsverket.se/English/Private-individuals/Working-in-Sweden.html',
+  },
+]
+
+export const countryByCode = Object.fromEntries(countries.map((country) => [country.code, country])) as Record<CountryCode, Country>
+export const getCountry = (code: CountryCode) => countryByCode[code]
+export const priorityCountries = countries.filter((country) => country.priority === 1)
