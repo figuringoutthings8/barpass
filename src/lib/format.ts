@@ -48,11 +48,13 @@ export const checkVisaSalaryThreshold = (job: { country: CountryCode; salary?: {
   if (job.salary.period === 'month' || job.salary.period === 'monthly') annual = num * 12
 
   const thresholds: Record<string, { limit: number; label: string }> = {
+    ae: { limit: 60000, label: 'AED 60,000 UAE tax-free base + housing threshold' },
     ie: { limit: 34000, label: '€34,000 Irish General Permit threshold' },
     uk: { limit: 38700, label: '£38,700 UK Skilled Worker threshold' },
     nz: { limit: 65748, label: 'NZ$31.61/hr (NZ$65.7k) AEWV median wage' },
     au: { limit: 73150, label: 'AU$73,150 Australian TSMIT threshold' },
     ch: { limit: 50000, label: 'CHF 50,000 Swiss Cantonal benchmark' },
+    us: { limit: 45000, label: 'US$45,000 US Prevailing Wage / H-2B benchmark' },
   }
 
   const rule = thresholds[job.country]

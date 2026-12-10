@@ -1,4 +1,4 @@
-export type CountryCode = 'nz' | 'au' | 'ch' | 'es' | 'nl' | 'fi' | 'no' | 'se' | 'ie' | 'uk'
+export type CountryCode = 'nz' | 'au' | 'ch' | 'es' | 'nl' | 'fi' | 'no' | 'se' | 'ie' | 'uk' | 'us' | 'ae'
 export type RoleCategory = 'Bartender' | 'Cocktail Bartender / Mixologist' | 'Head Bartender' | 'Bar Manager / Supervisor' | 'Bar Staff'
 export type SponsorshipEvidence = 'confirmed' | 'employer-signal' | 'not-stated' | 'ineligible'
 export type RelocationEvidence = 'confirmed' | 'not-stated' | 'not-offered'

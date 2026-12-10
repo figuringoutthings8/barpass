@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { ArrowUpRight, BadgeCheck, Calculator, Check, CircleDollarSign, Copy, FileCheck2, Globe2, Landmark, Plane, ShieldCheck, Table } from 'lucide-react'
+import { ArrowUpRight, BadgeCheck, Calculator, Copy, FileCheck2, Globe2, Landmark, Plane, ShieldCheck, Table } from 'lucide-react'
 import { countries } from '../data/countries'
 import type { CountryCode } from '../types'
 import { copyText } from '../lib/format'
@@ -12,13 +12,15 @@ const costItems = [
   { id: 'nomination', label: 'Employer nomination or labour agreement costs', icon: Landmark },
   { id: 'flights', label: 'Flights to the destination', icon: Plane },
   { id: 'housing', label: 'Temporary accommodation or housing allowance', icon: Globe2 },
-  { id: 'deposit', label: 'Housing deposit and agency fees', icon: CircleDollarSign },
+  { id: 'deposit', label: 'Housing deposit and agency fees', icon: ShieldCheck },
   { id: 'documents', label: 'Medical, police checks and document legalisation', icon: ShieldCheck },
   { id: 'luggage', label: 'Luggage or relocation shipment', icon: Plane },
   { id: 'insurance', label: 'Health or travel insurance before payroll starts', icon: BadgeCheck },
 ]
 
 const salaryThresholds: Record<CountryCode, { country: string; flag: string; visa: string; threshold: string; annualLimit: number; note: string; currency: string }> = {
+  ae: { country: 'United Arab Emirates', flag: '🇦🇪', visa: 'MOHRE Work Permit & Residence Visa', threshold: 'AED 60,000 / year (Tax-Free + housing & flights)', annualLimit: 60000, note: 'Employer must legally cover 100% of visa, medical, Emirates ID, flight, and housing costs.', currency: 'AED' },
+  us: { country: 'United States', flag: '🇺🇸', visa: 'H-2B / H-1B / J-1', threshold: 'US$45,000 / year (Prevailing wage)', annualLimit: 45000, note: 'Employer must submit ETA-9142 labor certification and Form I-129 petition to USCIS.', currency: 'USD' },
   ie: { country: 'Ireland', flag: '🇮🇪', visa: 'General Employment Permit', threshold: '€34,000 / year', annualLimit: 34000, note: 'Applies to Bar Managers and Senior Mixologists filed with DETE.', currency: 'EUR' },
   uk: { country: 'United Kingdom', flag: '🇬🇧', visa: 'Skilled Worker Visa', threshold: '£38,700 / year (or SOC trade rate)', annualLimit: 38700, note: 'Requires Home Office Licensed Sponsor & Certificate of Sponsorship (CoS).', currency: 'GBP' },
   nz: { country: 'New Zealand', flag: '🇳🇿', visa: 'AEWV Work Visa', threshold: 'NZ$31.61 / hour (NZ$65,748/yr)', annualLimit: 65748, note: 'Employer must hold INZ Accreditation + approved Job Check.', currency: 'NZD' },
@@ -35,15 +37,15 @@ const message = (countryName: string) => `Hi,\n\nI'm very interested in opportun
 
 export function Visa() {
   const { notify, profile } = useApp()
-  const [countryCode, setCountryCode] = useState<CountryCode>('ie')
+  const [countryCode, setCountryCode] = useState<CountryCode>('ae')
   const country = countries.find((item) => item.code === countryCode)!
   const storageKey = `barpassport:v1:costs:${countryCode}`
   const [costs, setCosts] = useState<Record<string, CostStatus>>({})
 
   // Calculator State
-  const [calcCountry, setCalcCountry] = useState<CountryCode>('ie')
+  const [calcCountry, setCalcCountry] = useState<CountryCode>('ae')
   const [calcPeriod, setCalcPeriod] = useState<'year' | 'month' | 'hour'>('year')
-  const [calcAmount, setCalcAmount] = useState<string>('35000')
+  const [calcAmount, setCalcAmount] = useState<string>('72000')
 
   useEffect(() => {
     try { setCosts(JSON.parse(localStorage.getItem(storageKey) || '{}')) } catch { setCosts({}) }
@@ -92,7 +94,7 @@ export function Visa() {
         </section>
 
         <aside className="cost-panel panel">
-          <div className="panel-heading"><div><span className="panel-icon panel-icon-orange"><CircleDollarSign size={18} /></span><h2>Employer-paid checklist</h2></div><span className="cost-progress-label">{progress}%</span></div>
+          <div className="panel-heading"><div><span className="panel-icon panel-icon-orange"><Globe2 size={18} /></span><h2>Employer-paid checklist</h2></div><span className="cost-progress-label">{progress}%</span></div>
           <p className="panel-intro">Only mark “Employer-paid” when it is confirmed in writing.</p>
           <div className="progress-track cost-progress"><span style={{ width: `${progress}%` }} /></div>
           <div className="cost-summary"><span><strong>{paidCount}</strong> employer-paid</span><span><strong>{promisedCount}</strong> verbal promises</span><span><strong>{knownCount}/{costItems.length}</strong> discussed</span></div>
@@ -128,7 +130,7 @@ export function Visa() {
 
             <label className="field">
               <span>Offered Amount ({salaryThresholds[calcCountry].currency})</span>
-              <input type="number" min="0" value={calcAmount} onChange={(e) => setCalcAmount(e.target.value)} placeholder="e.g. 35000" />
+              <input type="number" min="0" value={calcAmount} onChange={(e) => setCalcAmount(e.target.value)} placeholder="e.g. 72000" />
             </label>
           </div>
 
@@ -154,7 +156,7 @@ export function Visa() {
       {/* STATIC THRESHOLD MATRIX TABLE */}
       <section className="dashboard-section threshold-section" style={{ marginTop: '2.5rem' }}>
         <div className="panel" style={{ padding: '1.5rem' }}>
-          <div className="panel-heading"><div><span className="panel-icon"><Table size={18} /></span><h2>Visa Salary Threshold Reference (10 Target Markets)</h2></div></div>
+          <div className="panel-heading"><div><span className="panel-icon"><Table size={18} /></span><h2>Visa Salary Threshold Reference (12 Target Markets)</h2></div></div>
           <p className="panel-intro" style={{ marginBottom: '1.25rem' }}>Non-EU and international candidates must meet legal minimum salary thresholds for work permit approval.</p>
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.9rem' }}>

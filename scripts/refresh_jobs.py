@@ -12,6 +12,7 @@ import html
 import json
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -19,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "src" / "data" / "jobs.json"
 USER_AGENT = "BarPassportFeed/1.0 (+personal hospitality job research)"
-TARGET_COUNTRIES = {"nz", "au", "ch", "es", "nl", "fi", "no", "se", "ie", "uk"}
+TARGET_COUNTRIES = {"nz", "au", "ch", "es", "nl", "fi", "no", "se", "ie", "uk", "us", "ae"}
 ROLE_RE = re.compile(
     r"bartend|mixolog|bar manager|bar supervisor|head bartender|lead bartender|bar staff|bar tender|bar captain|pub manager|taproom|beverage manager|cocktail|bar attendant|bar assistant",
     re.I,
@@ -57,18 +58,23 @@ def now_iso() -> str:
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
 
-def fetch(url: str, attempts: int = 3) -> str:
+def fetch(url: str, attempts: int = 2) -> str:
     if not (url.startswith("https://") or url.startswith("http://")):
         raise ValueError(f"Invalid URL scheme: {url}")
     last_error: Exception | None = None
     for attempt in range(attempts):
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=35) as response:
+            with urllib.request.urlopen(req, timeout=15) as response:
                 return response.read().decode("utf-8", "ignore")
+        except urllib.error.HTTPError as exc:
+            if exc.code in (404, 410):
+                raise exc
+            last_error = exc
+            time.sleep(1)
         except Exception as exc:  # noqa: BLE001 - feed should report source failures clearly
             last_error = exc
-            time.sleep(1.5 * (attempt + 1))
+            time.sleep(1)
     raise RuntimeError(f"Could not fetch {url}: {last_error}")
 
 
@@ -122,7 +128,6 @@ def is_bartending_title(title: str) -> bool:
     else:
         return False
 
-    # Exclude roles that are primarily kitchen/waiter/cleaning unless bartend/mixolog is explicit
     if re.search(r"\b(chef|cook|baker|commis|sous|kitchen|housekeep\w*|cleaner|receptionist|nurse|driver|accountant)\b", value) and not ("bartend" in value or "mixolog" in value):
         return False
     return True
@@ -149,12 +154,14 @@ def country_code(value: str) -> str | None:
         "netherlands": "nl", "nl": "nl", "finland": "fi", "fi": "fi",
         "norway": "no", "no": "no", "sweden": "se", "se": "se",
         "ireland": "ie", "ie": "ie", "united kingdom": "uk", "uk": "uk", "gb": "uk", "great britain": "uk",
+        "united states": "us", "us": "us", "usa": "us",
+        "united arab emirates": "ae", "uae": "ae", "dubai": "ae", "abu dhabi": "ae", "abudhabi": "ae", "ae": "ae",
     }
     return aliases.get(value)
 
 
 def score_job(country: str, category: str, sponsorship: str, relocation: str, posted_at: str) -> int:
-    score = {"nz": 35, "au": 35, "ch": 32, "ie": 35, "uk": 35}.get(country, 25)
+    score = {"nz": 35, "au": 35, "ch": 32, "ie": 35, "uk": 35, "us": 35, "ae": 35}.get(country, 25)
     score += {"confirmed": 35, "employer-signal": 20, "not-stated": 0, "ineligible": -100}[sponsorship]
     score += 20 if relocation == "confirmed" else 0
     score += {
@@ -302,7 +309,6 @@ def fetch_applywave(fetched_at: str) -> tuple[list[dict], list[str]]:
         ("uk", "Bartender"), ("uk", "Bar Manager"), ("uk", "Mixologist"),
         ("nz", "Bartender"), ("nz", "Bar Manager"), ("nz", "Mixologist"),
         ("au", "Bartender"), ("au", "Bar Manager"), ("au", "Mixologist"),
-        ("ch", "Bartender"), ("ch", "Mixologist"),
         ("es", "Bartender"), ("nl", "Bartender"),
         ("fi", "Bartender"), ("no", "Bartender"), ("se", "Bartender"),
     ]
@@ -320,6 +326,9 @@ def fetch_applywave(fetched_at: str) -> tuple[list[dict], list[str]]:
                 if item:
                     transformed.append(item)
             print(f"ApplyWave {country}/{query}: {len(jobs)} listings, {len(evidence)} evidence records")
+        except urllib.error.HTTPError as exc:
+            warnings.append(f"ApplyWave {country}/{query}: HTTP {exc.code}")
+            print(f"WARNING: {warnings[-1]}")
         except Exception as exc:  # noqa: BLE001
             warnings.append(f"ApplyWave {country}/{query}: {exc}")
             print(f"WARNING: {warnings[-1]}")

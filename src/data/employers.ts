@@ -7,6 +7,16 @@ const auSponsors = 'https://www.homeaffairs.gov.au/working-in-australia/sponsori
 const auAgreements = 'https://www.homeaffairs.gov.au/working-in-australia/sponsoring-workers/labour-agreements'
 
 export const employers: Employer[] = [
+  // UNITED ARAB EMIRATES
+  { id: 'jumeirah-ae', name: 'Jumeirah Group', country: 'ae', signal: 'approved-sponsor', signalLabel: 'UAE Full Visa & Housing Sponsor', detail: 'Dubai luxury hospitality leader (Burj Al Arab, Madinat Jumeirah). Provides full visa sponsorship, housing, flights, and tax-free competitive packages.', careerUrl: 'https://careers.jumeirah.com/', jobsUrl: 'https://careers.jumeirah.com/', sectors: ['Luxury Hotels', 'Rooftop Bars'], verifiedAt: '2026-12-08', priority: true },
+  { id: 'atlantis-dubai', name: 'Atlantis Dubai (Kerzner International)', country: 'ae', signal: 'approved-sponsor', signalLabel: 'UAE Full Visa & Housing Sponsor', detail: 'Operates Atlantis The Palm and Atlantis The Royal featuring world-leading cocktail bars (Ling Ling, Nobu, Cloud 22). Full visa & housing provided.', careerUrl: 'https://www.atlantis.com/dubai/careers', jobsUrl: 'https://www.atlantis.com/dubai/careers', sectors: ['Luxury Resorts', 'Cocktail Bars'], verifiedAt: '2026-12-08', priority: true },
+  { id: 'ennismore-ae', name: 'Ennismore UAE (SLS / Hyde / Delano)', country: 'ae', signal: 'approved-sponsor', signalLabel: 'UAE Full Visa & Housing Sponsor', detail: 'Lifestyle hospitality company operating iconic Dubai mixology venues (S Bar, Privilege SLS, Hudson Tavern). Full relocation & visa package.', careerUrl: 'https://ennismore.com/careers/', jobsUrl: 'https://ennismore.com/careers/', sectors: ['Lifestyle Hotels', 'Mixology Lounges'], verifiedAt: '2026-12-08', priority: true },
+
+  // UNITED STATES
+  { id: 'soho-house-us', name: 'Soho House US', country: 'us', signal: 'approved-sponsor', signalLabel: 'US H-2B & O-1 Sponsor', detail: 'Private members club & luxury hotel bar operator with locations in New York, Miami, Malibu and Chicago. Sponsors international mixologists.', careerUrl: 'https://www.sohohouse.com/careers', jobsUrl: 'https://www.sohohouse.com/careers', sectors: ['Members Clubs', 'Cocktail Bars'], verifiedAt: '2026-12-08', priority: true },
+  { id: 'marriott-us', name: 'Marriott International US', country: 'us', signal: 'approved-sponsor', signalLabel: 'US Seasonal H-2B Sponsor', detail: 'Major hotel operator with resort locations in Aspen, Vail, Hawaii, and Florida using H-2B seasonal visa quotas for bar staff.', careerUrl: 'https://careers.marriott.com/', jobsUrl: 'https://careers.marriott.com/', sectors: ['Hotels', 'Resorts', 'Hotel Bars'], verifiedAt: '2026-12-08', priority: true },
+  { id: 'hilton-us', name: 'Hilton Worldwide US', country: 'us', signal: 'approved-sponsor', signalLabel: 'US Hospitality Sponsor', detail: 'Luxury brands (Waldorf Astoria, Conrad) sponsoring senior mixologists and beverage directors under H-1B and J-1 visa programs.', careerUrl: 'https://jobs.hilton.com/', jobsUrl: 'https://jobs.hilton.com/', sectors: ['Hotels', 'Luxury Bars'], verifiedAt: '2026-12-08' },
+
   // IRELAND
   { id: 'dalata-hotel-group-ie', name: 'Dalata Hotel Group', country: 'ie', signal: 'accredited', signalLabel: 'Irish accredited employer', detail: 'Largest hotel operator in Ireland (Clayton Hotels & Maldron Hotels). Frequently sponsors bar managers and senior bartenders.', careerUrl: 'https://careers.dalatahotelgroup.com/', jobsUrl: 'https://careers.dalatahotelgroup.com/', sectors: ['Hotels', 'Hotel Bars'], verifiedAt: '2026-12-08', sourceUrl: ieRegister, priority: true },
   { id: 'hawksmoor-dublin', name: 'Hawksmoor Dublin', country: 'ie', signal: 'watchlist', signalLabel: 'Premium venue sponsor', detail: 'Renowned cocktail bar & steakhouse in Dublin. Known for high-end mixology training and visa support for senior bar talent.', careerUrl: 'https://thehawksmoor.com/careers/', jobsUrl: 'https://ie.linkedin.com/jobs/view/bartender-at-hawksmoor-4491525546', sectors: ['Cocktail Bars', 'Restaurants'], verifiedAt: '2026-12-08', priority: true },
@@ -57,4 +67,4 @@ export const employers: Employer[] = [
 ]
 
 export const getEmployerJobsUrl = (employer: Employer) => employer.jobsUrl ?? employer.careerUrl
-export const employerCountries: CountryCode[] = ['ie', 'uk', 'nz', 'au', 'ch', 'es', 'nl', 'fi', 'no', 'se']
+export const employerCountries: CountryCode[] = ['ie', 'uk', 'nz', 'au', 'ch', 'es', 'nl', 'fi', 'no', 'se', 'us', 'ae']

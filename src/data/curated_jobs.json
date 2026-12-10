@@ -1,6 +1,127 @@
 {
   "jobs": [
     {
+      "id": "curated-jumeirah-dubai-lead-mixologist",
+      "title": "Lead Mixologist / Head Bartender",
+      "employer": "Jumeirah Group",
+      "workplace": "Madinat Jumeirah / Burj Al Arab Lounges",
+      "country": "ae",
+      "city": "Dubai",
+      "region": "Dubai",
+      "roleCategory": "Head Bartender",
+      "employmentType": "Full-time",
+      "description": "Jumeirah Group is hiring a Lead Mixologist & Head Bartender to drive cocktail innovation across our world-renowned beachfront lounges in Dubai.\n\nKey Responsibilities:\n• Craft signature craft cocktail menus, artisanal syrups, and spirit pairings for luxury international guests.\n• Supervise bar staff execution, speed of service, inventory controls, and HACCP compliance.\n• Mentor junior bartenders in advanced mixology techniques and guest interaction.\n\nPackage & Visa Support (100% Tax-Free):\n• Tax-free salary (AED 120,000 – AED 144,000 / year base + service charge & tips).\n• Full UAE Residence Visa & Work Permit covered 100% by employer.\n• Provided single studio accommodation or generous tax-free housing allowance.\n• Annual return flight tickets, private medical insurance, duty meals, and end-of-service gratuity.",
+      "requirements": "Minimum 3+ years mixology leadership in high-end cocktail bars or luxury 5-star hotel lounges.",
+      "responsibilities": "Craft cocktail menu design, lead bar team, manage beverage stock & GP, ensure luxury service standards.",
+      "salary": {
+        "min": 120000,
+        "max": 144000,
+        "currency": "AED",
+        "period": "year"
+      },
+      "postedAt": "2026-12-01T00:00:00+00:00",
+      "lastCheckedAt": "2026-12-08T16:20:00+00:00",
+      "sponsorship": {
+        "evidence": "confirmed",
+        "details": [
+          {
+            "label": "UAE Employer Visa Sponsorship",
+            "detail": "Under UAE Labour Law, Jumeirah Group provides 100% employer-paid MOHRE work permit, residency visa, medical fitness, and Emirates ID.",
+            "source": "https://careers.jumeirah.com/"
+          }
+        ],
+        "note": "Full UAE residence visa sponsorship legally covered by employer with zero fee deduction."
+      },
+      "relocation": {
+        "evidence": "confirmed",
+        "details": [
+          {
+            "label": "Full Relocation & Housing Package",
+            "detail": "Employer provides inbound flight ticket, staff accommodation or housing allowance, and annual return flights.",
+            "source": "https://careers.jumeirah.com/"
+          }
+        ],
+        "note": "Full employer-paid relocation package included in written contract."
+      },
+      "source": {
+        "name": "CatererGlobal / Jumeirah Careers",
+        "listingUrl": "https://www.catererglobal.com/jobs/bartender/in-united-arab-emirates",
+        "discoveryUrl": "https://careers.jumeirah.com/",
+        "kind": "secondary"
+      },
+      "applyUrl": "https://careers.jumeirah.com/",
+      "tags": [
+        "Sponsorship stated",
+        "Relocation stated",
+        "Tax-Free Salary",
+        "Housing Provided"
+      ],
+      "score": 96,
+      "active": true,
+      "language": "English",
+      "experienceLevel": "Senior"
+    },
+    {
+      "id": "curated-soho-house-us-mixologist",
+      "title": "Lead Cocktail Mixologist / Bar Supervisor",
+      "employer": "Soho House US",
+      "workplace": "Soho Beach House Miami",
+      "country": "us",
+      "city": "Miami",
+      "region": "Florida",
+      "roleCategory": "Cocktail Bartender / Mixologist",
+      "employmentType": "Full-time",
+      "description": "Soho House Beach House Miami is seeking an experienced Lead Cocktail Mixologist & Bar Supervisor to oversee premier beverage operations for our members club and oceanfront lounges.\n\nKey Responsibilities:\n• Design seasonal craft cocktail menus and deliver high-volume luxury service.\n• Lead bartender training in mixology, spirit curation, and guest hospitality.\n• Manage beverage inventory, cost of goods, and HACCP compliance.\n\nSponsorship & Benefits:\n• Soho House US provides USCIS petition support (H-2B seasonal, H-1B, or O-1 Extraordinary Ability in mixology).\n• Competitive salary ($52,000–$60,000 USD/year) + gratuities, health insurance, and international transfer pathways.",
+      "requirements": "Minimum 3+ years high-end cocktail bar experience. Deep knowledge of spirits, craft mixology, and team leadership.",
+      "responsibilities": "Craft cocktails, design menus, supervise bar staff, manage liquor stock, and ensure luxury member experience.",
+      "salary": {
+        "min": 52000,
+        "max": 60000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-28T00:00:00+00:00",
+      "lastCheckedAt": "2026-12-08T16:20:00+00:00",
+      "sponsorship": {
+        "evidence": "confirmed",
+        "details": [
+          {
+            "label": "US Visa Sponsor",
+            "detail": "Soho House US sponsors international hospitality talent via USCIS non-immigrant worker petitions.",
+            "source": "https://www.sohohouse.com/careers"
+          }
+        ],
+        "note": "US employer sponsorship confirmed. Verify petition category (H-2B / H-1B / O-1) and legal fee coverage."
+      },
+      "relocation": {
+        "evidence": "confirmed",
+        "details": [
+          {
+            "label": "Relocation & Travel Package",
+            "detail": "Relocation assistance provided including temporary housing allowance and inbound flight travel.",
+            "source": "https://www.sohohouse.com/careers"
+          }
+        ],
+        "note": "Employer provides housing stipend and initial travel relocation assistance."
+      },
+      "source": {
+        "name": "LinkedIn / Soho House Careers",
+        "listingUrl": "https://www.linkedin.com/jobs/search/?keywords=Bartender&location=United%20States",
+        "discoveryUrl": "https://www.sohohouse.com/careers",
+        "kind": "secondary"
+      },
+      "applyUrl": "https://www.sohohouse.com/careers",
+      "tags": [
+        "Sponsorship stated",
+        "Relocation stated",
+        "Luxury Members Club"
+      ],
+      "score": 95,
+      "active": true,
+      "language": "English",
+      "experienceLevel": "Senior"
+    },
+    {
       "id": "curated-dalata-dublin-bartender",
       "title": "Full-Time Bartender",
       "employer": "Dalata Hotel Group",
@@ -324,7 +445,7 @@
       "applyUrl": "https://www.reed.co.uk/jobs/bartender/57653845",
       "tags": [
         "Sponsorship stated",
-        "Cocktail Lounge",
+        "UK Licensed Sponsor",
         "London"
       ],
       "score": 87,

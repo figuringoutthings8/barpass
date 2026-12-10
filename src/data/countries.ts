@@ -47,6 +47,48 @@ export const countries: Country[] = [
     officialUrl: 'https://www.gov.uk/skilled-worker-visa',
   },
   {
+    code: 'ae', name: 'United Arab Emirates', flag: '🇦🇪', priority: 1, currency: 'AED', language: 'English / Arabic',
+    marketNote: 'Dubai and Abu Dhabi boast world-class luxury hotel bars, rooftop lounges and fine-dining groups. Employers provide tax-free salaries, accommodation, flights and residence visas.',
+    boards: [
+      { name: 'CatererGlobal UAE', url: `https://www.catererglobal.com/jobs/bartender/in-united-arab-emirates`, description: 'Premier Middle East hospitality portal covering Dubai and Abu Dhabi hotel bars.' },
+      { name: 'Indeed UAE', url: `https://uae.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Major UAE job site for luxury hotel lounge and mixology roles.' },
+      { name: 'LinkedIn UAE', url: `https://www.linkedin.com/jobs/search/?keywords=${sponsoredQuery}&location=United%20Arab%20Emirates`, description: 'Filter for international hotel chains and luxury dining groups.' },
+      { name: 'Hosco UAE', url: `https://www.hosco.com/en/jobs/bartender/uae`, description: 'Global hospitality platform with top Dubai hotel and beach club vacancies.' },
+    ],
+    visaTitle: 'MOHRE Work Permit & UAE Residence Visa',
+    visaSummary: 'UAE employers are legally mandated under Article 6 of UAE Labour Law to cover 100% of visa, work permit, medical test, Emirates ID, and inbound travel costs.',
+    visaSteps: [
+      'Receive a formal MOHRE job offer contract specifying tax-free basic salary, housing allowance/provision, and flight tickets.',
+      'Employer issues your MOHRE Employment Entry Permit (E-Visa) prior to your travel to the UAE.',
+      'Fly to UAE on employer-paid airline tickets and complete the mandatory medical fitness exam and Emirates ID biometrics.',
+      'Employer completes residency visa stamping in your passport and issues your 2-year Emirates ID card.',
+      'Confirm written details on staff accommodation or tax-free housing allowance, duty meals, medical insurance, and annual flight allowance.',
+    ],
+    visaCaveat: 'Under UAE Labour Law (Decree-Law No. 33/2021), employers CANNOT charge recruitment fees, visa fees, or airfare costs to candidates. Salaries in the UAE are 100% tax-free.',
+    officialUrl: 'https://mohre.gov.ae/',
+  },
+  {
+    code: 'us', name: 'United States', flag: '🇺🇸', priority: 1, currency: 'USD', language: 'English',
+    marketNote: 'Major hotel bars, resort destinations and entertainment venues hire international bartenders under H-2B seasonal visas, J-1 exchange, or H-1B management petitions.',
+    boards: [
+      { name: 'Indeed US', url: `https://www.indeed.com/jobs?q=${sponsoredQuery}`, description: 'Major US portal for hotel lounge, resort and cocktail bar vacancies.' },
+      { name: 'LinkedIn US', url: `https://www.linkedin.com/jobs/search/?keywords=${sponsoredQuery}&location=United%20States`, description: 'Filter for international hotel brands and luxury bar groups.' },
+      { name: 'HospitalityOnline', url: `https://www.hospitalityonline.com/jobs?q=${sponsoredQuery}`, description: 'Dedicated US hospitality job board covering hotels and resorts.' },
+      { name: 'ApplyWave US', url: `https://applywave.app/visa-sponsorship-jobs/us?search=Bartender`, description: 'Roles cross-referenced with US visa sponsorship registers.' },
+    ],
+    visaTitle: 'H-2B Seasonal Visa / H-1B / J-1 Cultural Exchange',
+    visaSummary: 'US non-immigrant work visas require a US employer petition (Form I-129) approved by USCIS, meeting Department of Labor prevailing wage rules.',
+    visaSteps: [
+      'Confirm whether the employer sponsors H-2B seasonal temporary worker petitions, H-1B for bar management, or J-1 intern/trainee visas.',
+      'Verify that the offered wage meets or exceeds the US Department of Labor Prevailing Wage rate.',
+      'Obtain an approved Form I-129 petition approval notice (Form I-797) from the employer.',
+      'Confirm written coverage of petition costs, DS-160 visa processing, round-trip transportation, and staff housing.',
+      'Schedule and complete your consular visa interview at a US Embassy or Consulate before traveling.',
+    ],
+    visaCaveat: 'US hospitality sponsorship requires an approved USCIS petition. Seasonal resort locations (e.g. Florida, Aspen, Cape Cod) frequently utilize H-2B temporary worker quotas.',
+    officialUrl: 'https://www.uscis.gov/working-in-the-united-states',
+  },
+  {
     code: 'nz', name: 'New Zealand', flag: '🇳🇿', priority: 1, currency: 'NZD', language: 'English',
     marketNote: 'Accredited employers are the strongest starting point in Queenstown, Auckland and Wellington. Each role needs an approved Job Check.',
     boards: [
