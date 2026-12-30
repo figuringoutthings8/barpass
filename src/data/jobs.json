@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:44:59+00:00",
+  "generatedAt": "2026-12-30T12:58:06+00:00",
   "jobs": [
     {
       "id": "curated-jumeirah-dubai-lead-mixologist",
@@ -1034,6 +1034,53 @@
         "Head Bartender"
       ],
       "score": 80,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-802556",
+      "title": "Restaurant & Bar Manager",
+      "employer": "Perle Hotels",
+      "workplace": null,
+      "country": "uk",
+      "city": "Oban, Argyll and Bute",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-28T23:20:00.000000Z",
+      "lastCheckedAt": "2026-12-30T07:29:18.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/perle-hotels-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/AJEkN3G6HNkWOEw9pNXbpM5l90ZiYJaSaTJBu8vkNWC1XaUQAx2vdNmt019zBCzmu6HMdQUCwXp7k_nKxhNIAdOrWid3_Kz5jyOii4ag47bGinH8bmWkduf4qzCndlGw4u70LR3nj5jhvcBu2bXJYYjJ0pyhxQREawv2jns3O_CTUq-HYYSoVotuisxyYac4f2MyxQKDYQWzDz3qTsS-YuwyKRFuRTOLTG5xvWRyqQs",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/AJEkN3G6HNkWOEw9pNXbpM5l90ZiYJaSaTJBu8vkNWC1XaUQAx2vdNmt019zBCzmu6HMdQUCwXp7k_nKxhNIAdOrWid3_Kz5jyOii4ag47bGinH8bmWkduf4qzCndlGw4u70LR3nj5jhvcBu2bXJYYjJ0pyhxQREawv2jns3O_CTUq-HYYSoVotuisxyYac4f2MyxQKDYQWzDz3qTsS-YuwyKRFuRTOLTG5xvWRyqQs",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bar Manager / Supervisor"
+      ],
+      "score": 79,
       "active": true,
       "language": "en",
       "experienceLevel": null
@@ -2120,53 +2167,6 @@
       "experienceLevel": null
     },
     {
-      "id": "aw-739941",
-      "title": "Restaurant & Bar Manager",
-      "employer": "De Vere",
-      "workplace": null,
-      "country": "uk",
-      "city": "Chesham, Buckinghamshire",
-      "region": null,
-      "roleCategory": "Bar Manager / Supervisor",
-      "employmentType": "Not stated",
-      "description": "",
-      "salary": null,
-      "postedAt": "2026-12-18T06:28:50.000000Z",
-      "lastCheckedAt": "2026-12-29T08:04:32.000000Z",
-      "sponsorship": {
-        "evidence": "employer-signal",
-        "details": [
-          {
-            "label": "UK Home Office register",
-            "detail": "Skilled Worker, A rating",
-            "source": "https://applywave.app/companies/de-vere-care-partnership-ltd"
-          }
-        ],
-        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
-      },
-      "relocation": {
-        "evidence": "not-stated",
-        "details": [],
-        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
-      },
-      "source": {
-        "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/pSNiZlb2o3RF_xShgmWKo-V0PG_pBHEtUpVot8TIB9SlbX0ilTiuybDziev8kaTOn-NwfBwaLrJcdPUNHlijuVaIPWyemrY4eMl-I2CIsmOa4PYiX1XV-bqjh2Ab9hd84TmwmwIbNrt63KOQ0iuWIGYHOPgApOLE1coYgyaWsyBuLHSpFx3L7B5lE0HrWnGR3g9xyErtvpCD0zKYLzePYHXlDddoT2G9DYt6sZ7JqsA",
-        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
-        "kind": "register-backed"
-      },
-      "applyUrl": "https://jobviewtrack.com/v2/pSNiZlb2o3RF_xShgmWKo-V0PG_pBHEtUpVot8TIB9SlbX0ilTiuybDziev8kaTOn-NwfBwaLrJcdPUNHlijuVaIPWyemrY4eMl-I2CIsmOa4PYiX1XV-bqjh2Ab9hd84TmwmwIbNrt63KOQ0iuWIGYHOPgApOLE1coYgyaWsyBuLHSpFx3L7B5lE0HrWnGR3g9xyErtvpCD0zKYLzePYHXlDddoT2G9DYt6sZ7JqsA",
-      "tags": [
-        "Skilled Worker, A rating",
-        "Employer signal",
-        "Bar Manager / Supervisor"
-      ],
-      "score": 77,
-      "active": true,
-      "language": "en",
-      "experienceLevel": null
-    },
-    {
       "id": "aw-693648",
       "title": "Restaurant and Bar Manager, The Wild Rabbit",
       "employer": "Bamford Collection",
@@ -2447,6 +2447,53 @@
         "Accredited employer",
         "Employer signal",
         "Bartender"
+      ],
+      "score": 77,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-739941",
+      "title": "Restaurant & Bar Manager",
+      "employer": "De Vere",
+      "workplace": null,
+      "country": "uk",
+      "city": "Chesham, Buckinghamshire",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-18T06:28:50.000000Z",
+      "lastCheckedAt": "2026-12-29T08:04:32.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/de-vere-care-partnership-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/pSNiZlb2o3RF_xShgmWKo-V0PG_pBHEtUpVot8TIB9SlbX0ilTiuybDziev8kaTOn-NwfBwaLrJcdPUNHlijuVaIPWyemrY4eMl-I2CIsmOa4PYiX1XV-bqjh2Ab9hd84TmwmwIbNrt63KOQ0iuWIGYHOPgApOLE1coYgyaWsyBuLHSpFx3L7B5lE0HrWnGR3g9xyErtvpCD0zKYLzePYHXlDddoT2G9DYt6sZ7JqsA",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/pSNiZlb2o3RF_xShgmWKo-V0PG_pBHEtUpVot8TIB9SlbX0ilTiuybDziev8kaTOn-NwfBwaLrJcdPUNHlijuVaIPWyemrY4eMl-I2CIsmOa4PYiX1XV-bqjh2Ab9hd84TmwmwIbNrt63KOQ0iuWIGYHOPgApOLE1coYgyaWsyBuLHSpFx3L7B5lE0HrWnGR3g9xyErtvpCD0zKYLzePYHXlDddoT2G9DYt6sZ7JqsA",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bar Manager / Supervisor"
       ],
       "score": 77,
       "active": true,
@@ -3608,8 +3655,8 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
-      "postedAt": "2026-12-23T01:20:05.000000Z",
-      "lastCheckedAt": "2026-12-29T09:07:56.000000Z",
+      "postedAt": "2026-12-23T02:01:55.000000Z",
+      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
       "sponsorship": {
         "evidence": "employer-signal",
         "details": [
@@ -3628,58 +3675,11 @@
       },
       "source": {
         "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/ePqoqUdT9uRc9tyVHTzN4nKFMO2xUuZLO-03rKPQQ4hyuYF_vCOVjPnI5nFUAY-XwjoFUMX5s7q9oj4xZwVz1-65gO5PFOnsNmPUERWX32R58H6p-OC1Ap2VpD43o8rcPzYzjKLuf5Nn2GI-xQ3nhOfMLeieN9WVmYReGreCPxR2CTs52S5vTTUaky_XR0gymTXoHXO_mbJ9uUb21L38uv5ll9pwC2yPTrImE6H2cV8",
+        "listingUrl": "https://jobviewtrack.com/v2/V6x1SOqacWho3srKndhm_nUSBK6dOa2rVtWY3JVgTE8DrZfyWaGNeMc8lHT_LAmM0ozEtdLywaz-N-oUQw-jIrAPxCzaUcKDNOWuP_14zspjSxj6ZXzZRQ70hqGwabwTOazIGMsAAgAqT9F3XWLiPWxsFpD2fk5Q8oF4JWR4if3Pommtk8leYaKrdtmqUhNsO7sBk53H5NrCsSpv--d8L-_aDw00J_Fa0qQjIzKtPjU",
         "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
         "kind": "register-backed"
       },
-      "applyUrl": "https://jobviewtrack.com/v2/ePqoqUdT9uRc9tyVHTzN4nKFMO2xUuZLO-03rKPQQ4hyuYF_vCOVjPnI5nFUAY-XwjoFUMX5s7q9oj4xZwVz1-65gO5PFOnsNmPUERWX32R58H6p-OC1Ap2VpD43o8rcPzYzjKLuf5Nn2GI-xQ3nhOfMLeieN9WVmYReGreCPxR2CTs52S5vTTUaky_XR0gymTXoHXO_mbJ9uUb21L38uv5ll9pwC2yPTrImE6H2cV8",
-      "tags": [
-        "Skilled Worker, A rating",
-        "Employer signal",
-        "Bartender"
-      ],
-      "score": 76,
-      "active": true,
-      "language": "en",
-      "experienceLevel": null
-    },
-    {
-      "id": "aw-230160",
-      "title": "Bartender",
-      "employer": "Bacchanalia",
-      "workplace": null,
-      "country": "uk",
-      "city": "London",
-      "region": null,
-      "roleCategory": "Bartender",
-      "employmentType": "Not stated",
-      "description": "",
-      "salary": null,
-      "postedAt": "2026-12-22T04:13:21.000000Z",
-      "lastCheckedAt": "2026-12-29T09:07:57.000000Z",
-      "sponsorship": {
-        "evidence": "employer-signal",
-        "details": [
-          {
-            "label": "UK Home Office register",
-            "detail": "Skilled Worker, A rating",
-            "source": "https://applywave.app/companies/bacchanalia-ltd"
-          }
-        ],
-        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
-      },
-      "relocation": {
-        "evidence": "not-stated",
-        "details": [],
-        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
-      },
-      "source": {
-        "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/0Bl7iu0dj96e28u2ox91B-BvdysjWcW0AguguC7hKI6wcLxVlHuE0ec8xA95nKkXClG1Vse3t0Qfj9ueR6Xa6Y3bVoHwXtqs552mv7pQ5qf2n2jjaYqoZ-moakuLEnGRj9fxIVg20wpabsVNCZsVSmDvJfOkvqUWkDnWHnVTe7y5olDuxB3_vyRX4_JDvCzXjWHnYOt37hwbwaitHI2YtAVTKPD4jHNxAlVjdletazo",
-        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
-        "kind": "register-backed"
-      },
-      "applyUrl": "https://jobviewtrack.com/v2/0Bl7iu0dj96e28u2ox91B-BvdysjWcW0AguguC7hKI6wcLxVlHuE0ec8xA95nKkXClG1Vse3t0Qfj9ueR6Xa6Y3bVoHwXtqs552mv7pQ5qf2n2jjaYqoZ-moakuLEnGRj9fxIVg20wpabsVNCZsVSmDvJfOkvqUWkDnWHnVTe7y5olDuxB3_vyRX4_JDvCzXjWHnYOt37hwbwaitHI2YtAVTKPD4jHNxAlVjdletazo",
+      "applyUrl": "https://jobviewtrack.com/v2/V6x1SOqacWho3srKndhm_nUSBK6dOa2rVtWY3JVgTE8DrZfyWaGNeMc8lHT_LAmM0ozEtdLywaz-N-oUQw-jIrAPxCzaUcKDNOWuP_14zspjSxj6ZXzZRQ70hqGwabwTOazIGMsAAgAqT9F3XWLiPWxsFpD2fk5Q8oF4JWR4if3Pommtk8leYaKrdtmqUhNsO7sBk53H5NrCsSpv--d8L-_aDw00J_Fa0qQjIzKtPjU",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -3785,53 +3785,6 @@
       "experienceLevel": null
     },
     {
-      "id": "aw-770250",
-      "title": "Bartender",
-      "employer": "Heartwood Collection",
-      "workplace": null,
-      "country": "uk",
-      "city": "Newbury, Berkshire",
-      "region": null,
-      "roleCategory": "Bartender",
-      "employmentType": "Not stated",
-      "description": "",
-      "salary": null,
-      "postedAt": "2026-12-22T06:35:37.000000Z",
-      "lastCheckedAt": "2026-12-29T09:07:57.000000Z",
-      "sponsorship": {
-        "evidence": "employer-signal",
-        "details": [
-          {
-            "label": "UK Home Office register",
-            "detail": "Skilled Worker, A rating",
-            "source": "https://applywave.app/companies/heartwood-collection-holdings-limited"
-          }
-        ],
-        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
-      },
-      "relocation": {
-        "evidence": "not-stated",
-        "details": [],
-        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
-      },
-      "source": {
-        "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/k6_xLKCwhEL7nyKkf-6iozqzDlBPGE6L8VlRzkePOH4h_5tNVJFi2L1Fm12kUCk_YvjuBmgpLaJp5LVLlOWQusN5yQcrCwgjx-E2eXiZ8lJm5-gF-Z5uCa3-eNvQ0nahvn0Nzs4Nwtp17gSNM6ucJui9o8CeWamQ7ucbdNX1z6j1yl9pZDX6TU5CoBwGwlH69utnQtFm7E3QvcSTKXld2iVNe1pR1srk1_EYwW05RIc",
-        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
-        "kind": "register-backed"
-      },
-      "applyUrl": "https://jobviewtrack.com/v2/k6_xLKCwhEL7nyKkf-6iozqzDlBPGE6L8VlRzkePOH4h_5tNVJFi2L1Fm12kUCk_YvjuBmgpLaJp5LVLlOWQusN5yQcrCwgjx-E2eXiZ8lJm5-gF-Z5uCa3-eNvQ0nahvn0Nzs4Nwtp17gSNM6ucJui9o8CeWamQ7ucbdNX1z6j1yl9pZDX6TU5CoBwGwlH69utnQtFm7E3QvcSTKXld2iVNe1pR1srk1_EYwW05RIc",
-      "tags": [
-        "Skilled Worker, A rating",
-        "Employer signal",
-        "Bartender"
-      ],
-      "score": 76,
-      "active": true,
-      "language": "en",
-      "experienceLevel": null
-    },
-    {
       "id": "aw-418426",
       "title": "Bartender",
       "employer": "The Restaurant Group",
@@ -3872,6 +3825,53 @@
         "Skilled Worker, A rating",
         "Employer signal",
         "Bartender"
+      ],
+      "score": 76,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-739941",
+      "title": "Restaurant & Bar Manager",
+      "employer": "De Vere",
+      "workplace": null,
+      "country": "uk",
+      "city": "Chesham, Buckinghamshire",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-18T01:54:26.000000Z",
+      "lastCheckedAt": "2026-12-30T07:29:18.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/de-vere-care-partnership-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/3kmWEG9tE79D8o60yrMO90Yx6ylwrwzO-5GPB7KL8AuE6m4PS4AUV1LA_cXMZ4NJ2mpWyvzlAzCnfq8w4qRno7wFIDjVEOihnio6-SOChWJyFNyCGaQl-7QKtUdQRaZoMU_qx03vJKNgrMUr2VtsQ6D2ryEScLRK_cTR0z_r4Ti6wiLy3CoI_SeUVdIttazdLg_TvGn_hmLRpZEIBbNOdpzkmE3LeXnZpjZXkYo1Y04",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/3kmWEG9tE79D8o60yrMO90Yx6ylwrwzO-5GPB7KL8AuE6m4PS4AUV1LA_cXMZ4NJ2mpWyvzlAzCnfq8w4qRno7wFIDjVEOihnio6-SOChWJyFNyCGaQl-7QKtUdQRaZoMU_qx03vJKNgrMUr2VtsQ6D2ryEScLRK_cTR0z_r4Ti6wiLy3CoI_SeUVdIttazdLg_TvGn_hmLRpZEIBbNOdpzkmE3LeXnZpjZXkYo1Y04",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bar Manager / Supervisor"
       ],
       "score": 76,
       "active": true,
@@ -3971,6 +3971,147 @@
         "Accredited employer",
         "Employer signal",
         "Bar Manager / Supervisor"
+      ],
+      "score": 76,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-511055",
+      "title": "Bartender - ETM Sport London",
+      "employer": "ETM Group",
+      "workplace": null,
+      "country": "uk",
+      "city": "London",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-23T01:20:05.000000Z",
+      "lastCheckedAt": "2026-12-29T09:07:56.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/etm-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/ePqoqUdT9uRc9tyVHTzN4nKFMO2xUuZLO-03rKPQQ4hyuYF_vCOVjPnI5nFUAY-XwjoFUMX5s7q9oj4xZwVz1-65gO5PFOnsNmPUERWX32R58H6p-OC1Ap2VpD43o8rcPzYzjKLuf5Nn2GI-xQ3nhOfMLeieN9WVmYReGreCPxR2CTs52S5vTTUaky_XR0gymTXoHXO_mbJ9uUb21L38uv5ll9pwC2yPTrImE6H2cV8",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/ePqoqUdT9uRc9tyVHTzN4nKFMO2xUuZLO-03rKPQQ4hyuYF_vCOVjPnI5nFUAY-XwjoFUMX5s7q9oj4xZwVz1-65gO5PFOnsNmPUERWX32R58H6p-OC1Ap2VpD43o8rcPzYzjKLuf5Nn2GI-xQ3nhOfMLeieN9WVmYReGreCPxR2CTs52S5vTTUaky_XR0gymTXoHXO_mbJ9uUb21L38uv5ll9pwC2yPTrImE6H2cV8",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 76,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-230160",
+      "title": "Bartender",
+      "employer": "Bacchanalia",
+      "workplace": null,
+      "country": "uk",
+      "city": "London",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-22T04:13:21.000000Z",
+      "lastCheckedAt": "2026-12-29T09:07:57.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/bacchanalia-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/0Bl7iu0dj96e28u2ox91B-BvdysjWcW0AguguC7hKI6wcLxVlHuE0ec8xA95nKkXClG1Vse3t0Qfj9ueR6Xa6Y3bVoHwXtqs552mv7pQ5qf2n2jjaYqoZ-moakuLEnGRj9fxIVg20wpabsVNCZsVSmDvJfOkvqUWkDnWHnVTe7y5olDuxB3_vyRX4_JDvCzXjWHnYOt37hwbwaitHI2YtAVTKPD4jHNxAlVjdletazo",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/0Bl7iu0dj96e28u2ox91B-BvdysjWcW0AguguC7hKI6wcLxVlHuE0ec8xA95nKkXClG1Vse3t0Qfj9ueR6Xa6Y3bVoHwXtqs552mv7pQ5qf2n2jjaYqoZ-moakuLEnGRj9fxIVg20wpabsVNCZsVSmDvJfOkvqUWkDnWHnVTe7y5olDuxB3_vyRX4_JDvCzXjWHnYOt37hwbwaitHI2YtAVTKPD4jHNxAlVjdletazo",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 76,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-770250",
+      "title": "Bartender",
+      "employer": "Heartwood Collection",
+      "workplace": null,
+      "country": "uk",
+      "city": "Newbury, Berkshire",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-22T06:35:37.000000Z",
+      "lastCheckedAt": "2026-12-29T09:07:57.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/heartwood-collection-holdings-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/k6_xLKCwhEL7nyKkf-6iozqzDlBPGE6L8VlRzkePOH4h_5tNVJFi2L1Fm12kUCk_YvjuBmgpLaJp5LVLlOWQusN5yQcrCwgjx-E2eXiZ8lJm5-gF-Z5uCa3-eNvQ0nahvn0Nzs4Nwtp17gSNM6ucJui9o8CeWamQ7ucbdNX1z6j1yl9pZDX6TU5CoBwGwlH69utnQtFm7E3QvcSTKXld2iVNe1pR1srk1_EYwW05RIc",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/k6_xLKCwhEL7nyKkf-6iozqzDlBPGE6L8VlRzkePOH4h_5tNVJFi2L1Fm12kUCk_YvjuBmgpLaJp5LVLlOWQusN5yQcrCwgjx-E2eXiZ8lJm5-gF-Z5uCa3-eNvQ0nahvn0Nzs4Nwtp17gSNM6ucJui9o8CeWamQ7ucbdNX1z6j1yl9pZDX6TU5CoBwGwlH69utnQtFm7E3QvcSTKXld2iVNe1pR1srk1_EYwW05RIc",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
       ],
       "score": 76,
       "active": true,
@@ -5106,6 +5247,53 @@
       "experienceLevel": null
     },
     {
+      "id": "aw-230160",
+      "title": "Bartender",
+      "employer": "Bacchanalia",
+      "workplace": null,
+      "country": "uk",
+      "city": "London",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-22T07:17:33.000000Z",
+      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/bacchanalia-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/iv2kXMwGWHWZu9g0McT8TQGs5sS4guvhfMneSF5LtWfomj3vWAznfnecVaje60Ip1REm8W6v3guWbW9qIoMxdg93LCxNK1voi0q_VlbuxMaT4RgqDc4E2txVFAhsr_zsEVzAPLmRbKVBj_9guHPtkAZdahAqLVHGHzkgjAVdPSqIhUrkqr-fBwILjhqcNPUq1GrNHf0x1NTpv70re0TFVI_iw7heE3ks2MqoHrR7tUE",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/iv2kXMwGWHWZu9g0McT8TQGs5sS4guvhfMneSF5LtWfomj3vWAznfnecVaje60Ip1REm8W6v3guWbW9qIoMxdg93LCxNK1voi0q_VlbuxMaT4RgqDc4E2txVFAhsr_zsEVzAPLmRbKVBj_9guHPtkAZdahAqLVHGHzkgjAVdPSqIhUrkqr-fBwILjhqcNPUq1GrNHf0x1NTpv70re0TFVI_iw7heE3ks2MqoHrR7tUE",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 75,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
       "id": "aw-648017",
       "title": "Bartender",
       "employer": "Four Seasons",
@@ -5142,6 +5330,53 @@
         "kind": "register-backed"
       },
       "applyUrl": "https://uk.indeed.com/viewjob?jk=1923f20644b538c8",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 75,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-770250",
+      "title": "Bartender",
+      "employer": "Heartwood Collection",
+      "workplace": null,
+      "country": "uk",
+      "city": "Newbury, Berkshire",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-22T08:49:18.000000Z",
+      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/heartwood-collection-holdings-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/bC-RKij6x-wTd4oxdmsF4XxapO02pcfmA4vae8qc3Jyg2AIb1zttWZ931jAc5XvupBZfNOWzrP1wu7G_3i1WWd_XaJ83TtQFCs7o3pC2yM-vMSDOwB9n9cZotfUSRJDHj3LPnNgMJnDE0uHYyhUxS4HBj_xSnH3xwlPFsKFavy08xV5xlBhseFXkefWn3bwffne-xRB5g4uW5HWtyFOFXGr0ijmVG_sX9pQkibKUeWA",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/bC-RKij6x-wTd4oxdmsF4XxapO02pcfmA4vae8qc3Jyg2AIb1zttWZ931jAc5XvupBZfNOWzrP1wu7G_3i1WWd_XaJ83TtQFCs7o3pC2yM-vMSDOwB9n9cZotfUSRJDHj3LPnNgMJnDE0uHYyhUxS4HBj_xSnH3xwlPFsKFavy08xV5xlBhseFXkefWn3bwffne-xRB5g4uW5HWtyFOFXGr0ijmVG_sX9pQkibKUeWA",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -6151,8 +6386,8 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
-      "postedAt": "2026-12-16T02:42:32.000000Z",
-      "lastCheckedAt": "2026-12-29T09:07:57.000000Z",
+      "postedAt": "2026-12-16T05:21:30.000000Z",
+      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
       "sponsorship": {
         "evidence": "employer-signal",
         "details": [
@@ -6171,11 +6406,11 @@
       },
       "source": {
         "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/SpeiyfvZB2qmUXfY3_FfBPtreuff9Z3BYvSDlsJzrmXPCqHvps_zmPxVljCt5v7XlubgOw_75ZnP_wa8cNWMOjwxvFVY_y7R5cfksmjboE-bY2IYe5GFZoBP1RH5H7j5-5L9qurS_s0e5s_40KbrkwaPR8aYoPBqC-AMSpfih2WcXeTjrfVwzecG8cV1d-Hex654CI-Q4TYhuIMB_dK9G0guTvzf85qNoHWofmV9Nzs",
+        "listingUrl": "https://jobviewtrack.com/v2/Gis0kL11d5YrDNiifCXDszbRDNieOqO-dXd1WOVpilKE8KtPo79zHZsPHxy7WasPmxrPtq_7jSQwOJfCPL9NTkb7-llgCq_abyC3yqmLPGX2GP8ilZM_oN3AO5UobWYhZyH2cx5SSHvaXu0o3LRyBFXyOLkEP0ZAW_cNWVMH5L3YLpnsRM-qHLrQVxnHbrWnuYuzUzUb5DT2-2F8LUnjebB82F9HVvfvbf62TGH-0go",
         "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
         "kind": "register-backed"
       },
-      "applyUrl": "https://jobviewtrack.com/v2/SpeiyfvZB2qmUXfY3_FfBPtreuff9Z3BYvSDlsJzrmXPCqHvps_zmPxVljCt5v7XlubgOw_75ZnP_wa8cNWMOjwxvFVY_y7R5cfksmjboE-bY2IYe5GFZoBP1RH5H7j5-5L9qurS_s0e5s_40KbrkwaPR8aYoPBqC-AMSpfih2WcXeTjrfVwzecG8cV1d-Hex654CI-Q4TYhuIMB_dK9G0guTvzf85qNoHWofmV9Nzs",
+      "applyUrl": "https://jobviewtrack.com/v2/Gis0kL11d5YrDNiifCXDszbRDNieOqO-dXd1WOVpilKE8KtPo79zHZsPHxy7WasPmxrPtq_7jSQwOJfCPL9NTkb7-llgCq_abyC3yqmLPGX2GP8ilZM_oN3AO5UobWYhZyH2cx5SSHvaXu0o3LRyBFXyOLkEP0ZAW_cNWVMH5L3YLpnsRM-qHLrQVxnHbrWnuYuzUzUb5DT2-2F8LUnjebB82F9HVvfvbf62TGH-0go",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -6286,6 +6521,53 @@
       "experienceLevel": null
     },
     {
+      "id": "aw-779503",
+      "title": "Bartender",
+      "employer": "Marriott International",
+      "workplace": null,
+      "country": "au",
+      "city": "Sydney, NSW, AU",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Part-time",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-18T00:00:00.000000Z",
+      "lastCheckedAt": "2026-12-27T10:47:42.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Australian Home Affairs",
+            "detail": "Accredited sponsor",
+            "source": "https://applywave.app/companies/marriott-international-management-company-bv"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://au.indeed.com/viewjob?jk=97728bce9cdafaa3",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/au?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://au.indeed.com/viewjob?jk=97728bce9cdafaa3",
+      "tags": [
+        "Accredited sponsor",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 74,
+      "active": true,
+      "language": "fr",
+      "experienceLevel": null
+    },
+    {
       "id": "aw-639619",
       "title": "Bartender",
       "employer": "Village Roadshow",
@@ -6324,6 +6606,53 @@
       "applyUrl": "https://au.indeed.com/viewjob?jk=ba81760eea62378d",
       "tags": [
         "Accredited sponsor",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 74,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-431977",
+      "title": "Bartender",
+      "employer": "Apex Hotels",
+      "workplace": null,
+      "country": "uk",
+      "city": "Bath",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-16T02:42:32.000000Z",
+      "lastCheckedAt": "2026-12-29T09:07:57.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/apex-hotels-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/SpeiyfvZB2qmUXfY3_FfBPtreuff9Z3BYvSDlsJzrmXPCqHvps_zmPxVljCt5v7XlubgOw_75ZnP_wa8cNWMOjwxvFVY_y7R5cfksmjboE-bY2IYe5GFZoBP1RH5H7j5-5L9qurS_s0e5s_40KbrkwaPR8aYoPBqC-AMSpfih2WcXeTjrfVwzecG8cV1d-Hex654CI-Q4TYhuIMB_dK9G0guTvzf85qNoHWofmV9Nzs",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/SpeiyfvZB2qmUXfY3_FfBPtreuff9Z3BYvSDlsJzrmXPCqHvps_zmPxVljCt5v7XlubgOw_75ZnP_wa8cNWMOjwxvFVY_y7R5cfksmjboE-bY2IYe5GFZoBP1RH5H7j5-5L9qurS_s0e5s_40KbrkwaPR8aYoPBqC-AMSpfih2WcXeTjrfVwzecG8cV1d-Hex654CI-Q4TYhuIMB_dK9G0guTvzf85qNoHWofmV9Nzs",
+      "tags": [
+        "Skilled Worker, A rating",
         "Employer signal",
         "Bartender"
       ],
@@ -10547,6 +10876,100 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
+      "postedAt": "2026-11-30T23:24:45.000000Z",
+      "lastCheckedAt": "2026-12-30T08:11:32.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Immigration New Zealand",
+            "detail": "Accredited employer",
+            "source": "https://applywave.app/companies/skyline-queenstown"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/FI82W9-xWecdCM7D91HjTDWC0dqwCUY55BGOUwgujNDAlScWwOKU1ojnLP3lSXr88-BJ9gLgv9lLsEiwe43kB0cWVHVtK5QZCA41o9elLwVDv-mheOdtnhD9GAPgtfs1Bnu6WYfT99WwmuNwh69y3OTwcO20ekhS8Ail5ttY6JMamgI7tr3RRXJNypIb9S6snGYHPrBcF5JMDWBi7QNp5Fhf-J8_w4YPlB8R3HNzI8k",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/FI82W9-xWecdCM7D91HjTDWC0dqwCUY55BGOUwgujNDAlScWwOKU1ojnLP3lSXr88-BJ9gLgv9lLsEiwe43kB0cWVHVtK5QZCA41o9elLwVDv-mheOdtnhD9GAPgtfs1Bnu6WYfT99WwmuNwh69y3OTwcO20ekhS8Ail5ttY6JMamgI7tr3RRXJNypIb9S6snGYHPrBcF5JMDWBi7QNp5Fhf-J8_w4YPlB8R3HNzI8k",
+      "tags": [
+        "Accredited employer",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 70,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-557025",
+      "title": "Cocktail Bartender - QT Queenstown",
+      "employer": "EVT",
+      "workplace": null,
+      "country": "nz",
+      "city": "Queenstown, Otago",
+      "region": null,
+      "roleCategory": "Cocktail Bartender / Mixologist",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-11-17T05:30:36.000000Z",
+      "lastCheckedAt": "2026-12-30T09:03:31.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Immigration New Zealand",
+            "detail": "Accredited employer",
+            "source": "https://applywave.app/companies/energy-vets-taranaki-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/34db88ffV8YdUjmUoaQHI5Gke94y3T5nkxEB_gVXvHlG81Ac0XueIEDEDvd7A8C31hKVlpcsiwhXQhg9wXtQIa2wLD9qGijiXxsr0xQJeKIrC5VL9aLyl5zgyDeakmGdDiuKXcb93fg_orA8YS7rTA2kO55bRFZN6981xhh0lbYgLiB9LxN69FmUg6RUvICM8ed9iWDIzmVJ_-DZCj658RfeRrY9io4ytHL1YLW2qA0",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/34db88ffV8YdUjmUoaQHI5Gke94y3T5nkxEB_gVXvHlG81Ac0XueIEDEDvd7A8C31hKVlpcsiwhXQhg9wXtQIa2wLD9qGijiXxsr0xQJeKIrC5VL9aLyl5zgyDeakmGdDiuKXcb93fg_orA8YS7rTA2kO55bRFZN6981xhh0lbYgLiB9LxN69FmUg6RUvICM8ed9iWDIzmVJ_-DZCj658RfeRrY9io4ytHL1YLW2qA0",
+      "tags": [
+        "Accredited employer",
+        "Employer signal",
+        "Cocktail Bartender / Mixologist"
+      ],
+      "score": 70,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-638558",
+      "title": "Food & Beverage Attendant (Bartender)",
+      "employer": "Skyline Queenstown",
+      "workplace": null,
+      "country": "nz",
+      "city": "Queenstown",
+      "region": "Otago",
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
       "postedAt": "2026-11-30T23:50:04.000000Z",
       "lastCheckedAt": "2026-12-29T08:30:03.000000Z",
       "sponsorship": {
@@ -12595,8 +13018,8 @@
     }
   ],
   "stats": {
-    "total": 264,
-    "sponsorSignals": 260,
+    "total": 273,
+    "sponsorSignals": 269,
     "confirmedSponsorship": 6,
     "confirmedRelocation": 4,
     "discovery": 1
