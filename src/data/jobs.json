@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:58:06+00:00",
+  "generatedAt": "2026-12-31T13:17:29+00:00",
   "jobs": [
     {
       "id": "curated-jumeirah-dubai-lead-mixologist",
@@ -1034,6 +1034,53 @@
         "Head Bartender"
       ],
       "score": 80,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-802556",
+      "title": "Restaurant & Bar Manager",
+      "employer": "Perle Hotels",
+      "workplace": null,
+      "country": "uk",
+      "city": "Oban, Argyll and Bute",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-28T23:57:28.000000Z",
+      "lastCheckedAt": "2026-12-31T07:23:07.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/perle-hotels-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/jHtDxYcd6NFGMolofJ2lk_PHPN1hSiem35w0E1gdq5fIG-9UU8oyDnF2HcKo_B3IFbRr2eMCwUWEWOCMCxHOtAHoyMjfsCteenU1GVASw3rrUTVIdrTYL7mO85zmq2A6KcfH4cy5tIGfKqc9jP3Evt4SRMjgtRTgsA4heWJbVVaYTXUh86kja-1JsUQ7ZQMxEcBTPs42AIBySKWE3lz5I3fZnW1l_sBBGWG-Y9DVmKM",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/jHtDxYcd6NFGMolofJ2lk_PHPN1hSiem35w0E1gdq5fIG-9UU8oyDnF2HcKo_B3IFbRr2eMCwUWEWOCMCxHOtAHoyMjfsCteenU1GVASw3rrUTVIdrTYL7mO85zmq2A6KcfH4cy5tIGfKqc9jP3Evt4SRMjgtRTgsA4heWJbVVaYTXUh86kja-1JsUQ7ZQMxEcBTPs42AIBySKWE3lz5I3fZnW1l_sBBGWG-Y9DVmKM",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bar Manager / Supervisor"
+      ],
+      "score": 79,
       "active": true,
       "language": "en",
       "experienceLevel": null
@@ -2156,6 +2203,53 @@
         "kind": "register-backed"
       },
       "applyUrl": "https://uk.indeed.com/viewjob?jk=317f8f28b303e933",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 77,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-806001",
+      "title": "Bartender",
+      "employer": "Heartwood Collection",
+      "workplace": null,
+      "country": "uk",
+      "city": "Beaconsfield, Buckinghamshire",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-30T05:11:01.000000Z",
+      "lastCheckedAt": "2026-12-31T08:54:27.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/heartwood-collection-holdings-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/OosMhia66OqzYgSdYku6cZjr-xqWfrYv0G0zLgCISiyK2eflmPvGMr8uQQDSJi92a5r0Em_lq4aPNU9LEZosU3i0WsJtVygBGP4Kq2l8Grr733ukuWD3Ya43-aXSO20ysgP6_r1w-qLyLd6-j04nVY96OETYHN9vpqUUo1kC88VSfip73q6UkLe3eZyN9dL9To2tThzteRk-_zHb41VaOa3BLjW9R9m5XNm3UZinlJk",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/OosMhia66OqzYgSdYku6cZjr-xqWfrYv0G0zLgCISiyK2eflmPvGMr8uQQDSJi92a5r0Em_lq4aPNU9LEZosU3i0WsJtVygBGP4Kq2l8Grr733ukuWD3Ya43-aXSO20ysgP6_r1w-qLyLd6-j04nVY96OETYHN9vpqUUo1kC88VSfip73q6UkLe3eZyN9dL9To2tThzteRk-_zHb41VaOa3BLjW9R9m5XNm3UZinlJk",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -3644,53 +3738,6 @@
       "experienceLevel": null
     },
     {
-      "id": "aw-511055",
-      "title": "Bartender - ETM Sport London",
-      "employer": "ETM Group",
-      "workplace": null,
-      "country": "uk",
-      "city": "London",
-      "region": null,
-      "roleCategory": "Bartender",
-      "employmentType": "Not stated",
-      "description": "",
-      "salary": null,
-      "postedAt": "2026-12-23T02:01:55.000000Z",
-      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
-      "sponsorship": {
-        "evidence": "employer-signal",
-        "details": [
-          {
-            "label": "UK Home Office register",
-            "detail": "Skilled Worker, A rating",
-            "source": "https://applywave.app/companies/etm-limited"
-          }
-        ],
-        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
-      },
-      "relocation": {
-        "evidence": "not-stated",
-        "details": [],
-        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
-      },
-      "source": {
-        "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/V6x1SOqacWho3srKndhm_nUSBK6dOa2rVtWY3JVgTE8DrZfyWaGNeMc8lHT_LAmM0ozEtdLywaz-N-oUQw-jIrAPxCzaUcKDNOWuP_14zspjSxj6ZXzZRQ70hqGwabwTOazIGMsAAgAqT9F3XWLiPWxsFpD2fk5Q8oF4JWR4if3Pommtk8leYaKrdtmqUhNsO7sBk53H5NrCsSpv--d8L-_aDw00J_Fa0qQjIzKtPjU",
-        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
-        "kind": "register-backed"
-      },
-      "applyUrl": "https://jobviewtrack.com/v2/V6x1SOqacWho3srKndhm_nUSBK6dOa2rVtWY3JVgTE8DrZfyWaGNeMc8lHT_LAmM0ozEtdLywaz-N-oUQw-jIrAPxCzaUcKDNOWuP_14zspjSxj6ZXzZRQ70hqGwabwTOazIGMsAAgAqT9F3XWLiPWxsFpD2fk5Q8oF4JWR4if3Pommtk8leYaKrdtmqUhNsO7sBk53H5NrCsSpv--d8L-_aDw00J_Fa0qQjIzKtPjU",
-      "tags": [
-        "Skilled Worker, A rating",
-        "Employer signal",
-        "Bartender"
-      ],
-      "score": 76,
-      "active": true,
-      "language": "en",
-      "experienceLevel": null
-    },
-    {
       "id": "aw-653746",
       "title": "Bartender",
       "employer": "Topgolf",
@@ -3843,8 +3890,8 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
-      "postedAt": "2026-12-18T01:54:26.000000Z",
-      "lastCheckedAt": "2026-12-30T07:29:18.000000Z",
+      "postedAt": "2026-12-18T08:48:48.000000Z",
+      "lastCheckedAt": "2026-12-31T07:23:07.000000Z",
       "sponsorship": {
         "evidence": "employer-signal",
         "details": [
@@ -3863,11 +3910,11 @@
       },
       "source": {
         "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/3kmWEG9tE79D8o60yrMO90Yx6ylwrwzO-5GPB7KL8AuE6m4PS4AUV1LA_cXMZ4NJ2mpWyvzlAzCnfq8w4qRno7wFIDjVEOihnio6-SOChWJyFNyCGaQl-7QKtUdQRaZoMU_qx03vJKNgrMUr2VtsQ6D2ryEScLRK_cTR0z_r4Ti6wiLy3CoI_SeUVdIttazdLg_TvGn_hmLRpZEIBbNOdpzkmE3LeXnZpjZXkYo1Y04",
+        "listingUrl": "https://jobviewtrack.com/v2/4AmDkLhG6D1XObR5YD0cGCgechApCHxWGzN8PSWEMDhPhAcIcyXCYVZplJTdCiXYtzVSeqiLW3KSD7p0Pp6NVI-XmGRkkfrwnq9h2F7K67K8lJs6k_gzGwaIcWuQ6mmw6JLYBbDD1e102aW5TFc2Pn5noCeobeWInZtQi0ngftnt1gCDMiQYFaz178oGUTnwHv_jCQG53gch8JCi6P_6-f0rPk3mMxvr_aZ7SmirppM",
         "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
         "kind": "register-backed"
       },
-      "applyUrl": "https://jobviewtrack.com/v2/3kmWEG9tE79D8o60yrMO90Yx6ylwrwzO-5GPB7KL8AuE6m4PS4AUV1LA_cXMZ4NJ2mpWyvzlAzCnfq8w4qRno7wFIDjVEOihnio6-SOChWJyFNyCGaQl-7QKtUdQRaZoMU_qx03vJKNgrMUr2VtsQ6D2ryEScLRK_cTR0z_r4Ti6wiLy3CoI_SeUVdIttazdLg_TvGn_hmLRpZEIBbNOdpzkmE3LeXnZpjZXkYo1Y04",
+      "applyUrl": "https://jobviewtrack.com/v2/4AmDkLhG6D1XObR5YD0cGCgechApCHxWGzN8PSWEMDhPhAcIcyXCYVZplJTdCiXYtzVSeqiLW3KSD7p0Pp6NVI-XmGRkkfrwnq9h2F7K67K8lJs6k_gzGwaIcWuQ6mmw6JLYBbDD1e102aW5TFc2Pn5noCeobeWInZtQi0ngftnt1gCDMiQYFaz178oGUTnwHv_jCQG53gch8JCi6P_6-f0rPk3mMxvr_aZ7SmirppM",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -3969,6 +4016,100 @@
       "applyUrl": "https://www.seek.co.nz/job/96099869",
       "tags": [
         "Accredited employer",
+        "Employer signal",
+        "Bar Manager / Supervisor"
+      ],
+      "score": 76,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-511055",
+      "title": "Bartender - ETM Sport London",
+      "employer": "ETM Group",
+      "workplace": null,
+      "country": "uk",
+      "city": "London",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-23T02:01:55.000000Z",
+      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/etm-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/V6x1SOqacWho3srKndhm_nUSBK6dOa2rVtWY3JVgTE8DrZfyWaGNeMc8lHT_LAmM0ozEtdLywaz-N-oUQw-jIrAPxCzaUcKDNOWuP_14zspjSxj6ZXzZRQ70hqGwabwTOazIGMsAAgAqT9F3XWLiPWxsFpD2fk5Q8oF4JWR4if3Pommtk8leYaKrdtmqUhNsO7sBk53H5NrCsSpv--d8L-_aDw00J_Fa0qQjIzKtPjU",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/V6x1SOqacWho3srKndhm_nUSBK6dOa2rVtWY3JVgTE8DrZfyWaGNeMc8lHT_LAmM0ozEtdLywaz-N-oUQw-jIrAPxCzaUcKDNOWuP_14zspjSxj6ZXzZRQ70hqGwabwTOazIGMsAAgAqT9F3XWLiPWxsFpD2fk5Q8oF4JWR4if3Pommtk8leYaKrdtmqUhNsO7sBk53H5NrCsSpv--d8L-_aDw00J_Fa0qQjIzKtPjU",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 76,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-739941",
+      "title": "Restaurant & Bar Manager",
+      "employer": "De Vere",
+      "workplace": null,
+      "country": "uk",
+      "city": "Chesham, Buckinghamshire",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-18T01:54:26.000000Z",
+      "lastCheckedAt": "2026-12-30T07:29:18.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/de-vere-care-partnership-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/3kmWEG9tE79D8o60yrMO90Yx6ylwrwzO-5GPB7KL8AuE6m4PS4AUV1LA_cXMZ4NJ2mpWyvzlAzCnfq8w4qRno7wFIDjVEOihnio6-SOChWJyFNyCGaQl-7QKtUdQRaZoMU_qx03vJKNgrMUr2VtsQ6D2ryEScLRK_cTR0z_r4Ti6wiLy3CoI_SeUVdIttazdLg_TvGn_hmLRpZEIBbNOdpzkmE3LeXnZpjZXkYo1Y04",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/3kmWEG9tE79D8o60yrMO90Yx6ylwrwzO-5GPB7KL8AuE6m4PS4AUV1LA_cXMZ4NJ2mpWyvzlAzCnfq8w4qRno7wFIDjVEOihnio6-SOChWJyFNyCGaQl-7QKtUdQRaZoMU_qx03vJKNgrMUr2VtsQ6D2ryEScLRK_cTR0z_r4Ti6wiLy3CoI_SeUVdIttazdLg_TvGn_hmLRpZEIBbNOdpzkmE3LeXnZpjZXkYo1Y04",
+      "tags": [
+        "Skilled Worker, A rating",
         "Employer signal",
         "Bar Manager / Supervisor"
       ],
@@ -5247,6 +5388,53 @@
       "experienceLevel": null
     },
     {
+      "id": "aw-511055",
+      "title": "Bartender - ETM Sport London",
+      "employer": "ETM Group",
+      "workplace": null,
+      "country": "uk",
+      "city": "London",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-23T03:06:01.000000Z",
+      "lastCheckedAt": "2026-12-31T08:54:27.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/etm-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/dmnGmDvRfZc4GI8MIiD33DdIuN9uyk6x4B9vZ56Y173AgDULDSmRk3k3LKeMKtJFI_T3a7sLFTlRKcYsZGzKlFx7L6X62uVcGjNqhsGMj2K3nHEo_DcKTKDF29v0XFIhwDo4tQciluNGLNJkxeJjOqSYitnVtBuEepDhTpITt-YmF6XRdmpx4_pTbvfCtTXMzkLfF4cfM4T2WAXQbHH-th5FWur-EgWiPS0BoNj-kno",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/dmnGmDvRfZc4GI8MIiD33DdIuN9uyk6x4B9vZ56Y173AgDULDSmRk3k3LKeMKtJFI_T3a7sLFTlRKcYsZGzKlFx7L6X62uVcGjNqhsGMj2K3nHEo_DcKTKDF29v0XFIhwDo4tQciluNGLNJkxeJjOqSYitnVtBuEepDhTpITt-YmF6XRdmpx4_pTbvfCtTXMzkLfF4cfM4T2WAXQbHH-th5FWur-EgWiPS0BoNj-kno",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 75,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
       "id": "aw-230160",
       "title": "Bartender",
       "employer": "Bacchanalia",
@@ -5258,8 +5446,8 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
-      "postedAt": "2026-12-22T07:17:33.000000Z",
-      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
+      "postedAt": "2026-12-22T01:04:58.000000Z",
+      "lastCheckedAt": "2026-12-31T08:54:27.000000Z",
       "sponsorship": {
         "evidence": "employer-signal",
         "details": [
@@ -5278,11 +5466,11 @@
       },
       "source": {
         "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/iv2kXMwGWHWZu9g0McT8TQGs5sS4guvhfMneSF5LtWfomj3vWAznfnecVaje60Ip1REm8W6v3guWbW9qIoMxdg93LCxNK1voi0q_VlbuxMaT4RgqDc4E2txVFAhsr_zsEVzAPLmRbKVBj_9guHPtkAZdahAqLVHGHzkgjAVdPSqIhUrkqr-fBwILjhqcNPUq1GrNHf0x1NTpv70re0TFVI_iw7heE3ks2MqoHrR7tUE",
+        "listingUrl": "https://jobviewtrack.com/v2/Zo0bCM9ZvUZayaw7jyExz4sS39r3YgoOmOTAiSJshwzqJlJYqDfpkbVOu2g9PK0ZX_W9ne-cYM75lglmc89N8LDAynO9nlAGIMl2pcuSE1dwh1T6pwlmf-AuFpYouTtk3r4WvMOCag7u5XV8hAsWLMiTjbZ0bgTtKH0K_ZcuYuIqJrTet-B5s9_sLA-igEygQqu7T5zO1fOaNpvobYqCpF-c0mMSiWa082j1ON9WtfM",
         "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
         "kind": "register-backed"
       },
-      "applyUrl": "https://jobviewtrack.com/v2/iv2kXMwGWHWZu9g0McT8TQGs5sS4guvhfMneSF5LtWfomj3vWAznfnecVaje60Ip1REm8W6v3guWbW9qIoMxdg93LCxNK1voi0q_VlbuxMaT4RgqDc4E2txVFAhsr_zsEVzAPLmRbKVBj_9guHPtkAZdahAqLVHGHzkgjAVdPSqIhUrkqr-fBwILjhqcNPUq1GrNHf0x1NTpv70re0TFVI_iw7heE3ks2MqoHrR7tUE",
+      "applyUrl": "https://jobviewtrack.com/v2/Zo0bCM9ZvUZayaw7jyExz4sS39r3YgoOmOTAiSJshwzqJlJYqDfpkbVOu2g9PK0ZX_W9ne-cYM75lglmc89N8LDAynO9nlAGIMl2pcuSE1dwh1T6pwlmf-AuFpYouTtk3r4WvMOCag7u5XV8hAsWLMiTjbZ0bgTtKH0K_ZcuYuIqJrTet-B5s9_sLA-igEygQqu7T5zO1fOaNpvobYqCpF-c0mMSiWa082j1ON9WtfM",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -5330,6 +5518,147 @@
         "kind": "register-backed"
       },
       "applyUrl": "https://uk.indeed.com/viewjob?jk=1923f20644b538c8",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 75,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-633961",
+      "title": "Bartender",
+      "employer": "Star Group",
+      "workplace": null,
+      "country": "nz",
+      "city": "Auckland City, N, NZ",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "Experience the vibrant beachfront energy of St Heliers at Moretons, where panoramic views of Rangitoto Island pair perfectly with a warm, neighbourly welcome. It’s a beloved local hub that captures the best of Auckland’s coastal lifestyle.\n\nWe’re on the lookout for a Bartender to join our crew and bring plenty of personality, energy and passion to the bar. If you love creating great experiences, enjoy getting to know your customers and can bring a positive attitude to every shift, we’d love to hear from you.\n\nYou’ll be right amongst the action, serving up customer favourites, pouring the perfect pint, mixing quality drinks and making sure everyone who pulls up a seat at the bar feels welcome. We’re after someone who can keep their cool when things get busy, works well as part of a team and knows how to have a bit of fun while still delivering great service.\n\nExperience counts too. Ideally, you’ll have at least one year’s experience in a busy hospitality venue, be confident working behind the bar and know how to thrive when the pace picks up. Most importantly, you’ll bring a strong work ethic, a great attitude and a genuine passion for hospitality.\n\nIf you’re an absolute legend behind the bar, enjoy brightening people’s days and want to work with a great crew in one of Auckland’s best beachfront spots, Moretons could be the place for you!",
+      "salary": null,
+      "postedAt": "2026-11-29T00:00:00.000000Z",
+      "lastCheckedAt": "2026-12-10T07:56:33.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Immigration New Zealand",
+            "detail": "Accredited employer",
+            "source": "https://applywave.app/companies/star-group"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://nz.indeed.com/viewjob?jk=93e26247f0ea06bf",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://nz.indeed.com/viewjob?jk=93e26247f0ea06bf",
+      "tags": [
+        "Accredited employer",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 75,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-609377",
+      "title": "Bartender",
+      "employer": "SkyCity",
+      "workplace": null,
+      "country": "nz",
+      "city": "Auckland City, N, NZ",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Part-time",
+      "description": "E pā ana ki a SkyCity | About SkyCity\n\nSkyCity is one of New Zealand’s premier entertainment destinations, located in the heart of Auckland’s CBD. We offer a world-class casino, award-winning restaurants and bars, luxury hotels, the iconic Sky Tower, and state of the art event and convention facilities. With nearly 3,000 employees representing over 70 cultures and working across 200+ roles, SkyCity is a vibrant, diverse, and dynamic workplace where there are opportunities for everyone to grow and thrive.\n\nE pā ana ki a Flare Bar | About Flare Bar\n\nLocated in the heart of SkyCity’s Auckland Casino, this sophisticated yet approachable bar is the ultimate spot for stylish evenings and unforgettable moments. With its dazzling interiors, vibrant atmosphere, and a drinks menu that’s second to none, it’s the perfect place to enjoy expertly crafted cocktails before or after the show. Whether you’re a local or a visitor, this venue is all about elevating your night out with a touch of glitz and a whole lot of fun.\n\nMō te Tūranga | About the Role\n\nWe have exciting opportunities for enthusiastic bartenders to join our team at Flare Bar.\n\nAs part of this fast‑paced environment, you’ll showcase your bartending skills, maintain a clean and welcoming bar area, and help guests celebrate, unwind, or enjoy the entertainment around them.\n\nMōu | About You\n\nWe have a few requirements that do need to be met first though, so have a look at this list and see if you tick all the boxes:\n\n* Over 20 years of age (due to Government regulations)\n* Cocktail making experience aswell as Barista experience\n* Able to work a mix of days, nights and weekends\n* Friendly, positive attitude\n* Strong customer service experience\n\nNgā painga | Benefits\n\n* Work with people who care, are driven and energetic\n* A supportive and diverse company culture\n* $2.50 cooked meals in our staff cafeteria (there's some healthy salads as well)\n* Heavily discounted staff car parking and dry cleaning\n* Subsidised medical insurance\n* Career progression\n* Discounts at our outlets\n\nWe can't wait for you to show us your bartending skills so hit the apply button now if you would like to be part of the team!\n\nAt SkyCity, our career opportunities are as diverse as our workforce. We don't just embrace differences; we value and support them. Our hiring is centred on capability and performance, regardless of gender, gender identity, race, origin, age, educational background, disability, or religious beliefs. We're here to empower you to shine. Our willingness to adapt ensures you can chart your path with us! Join us at SkyCity and be extraordinary by being you.\n\nSkyCity takes its commitment to Host Responsibility seriously. Every member of our team, no matter their role, contributes towards SkyCity's culture of customer care.",
+      "salary": null,
+      "postedAt": "2026-11-27T00:00:00.000000Z",
+      "lastCheckedAt": "2026-12-08T06:24:51.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Immigration New Zealand",
+            "detail": "Accredited employer",
+            "source": "https://applywave.app/companies/skycity"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://nz.indeed.com/viewjob?jk=6fb485180cf90688",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://nz.indeed.com/viewjob?jk=6fb485180cf90688",
+      "tags": [
+        "Accredited employer",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 75,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-230160",
+      "title": "Bartender",
+      "employer": "Bacchanalia",
+      "workplace": null,
+      "country": "uk",
+      "city": "London",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-22T07:17:33.000000Z",
+      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/bacchanalia-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/iv2kXMwGWHWZu9g0McT8TQGs5sS4guvhfMneSF5LtWfomj3vWAznfnecVaje60Ip1REm8W6v3guWbW9qIoMxdg93LCxNK1voi0q_VlbuxMaT4RgqDc4E2txVFAhsr_zsEVzAPLmRbKVBj_9guHPtkAZdahAqLVHGHzkgjAVdPSqIhUrkqr-fBwILjhqcNPUq1GrNHf0x1NTpv70re0TFVI_iw7heE3ks2MqoHrR7tUE",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/iv2kXMwGWHWZu9g0McT8TQGs5sS4guvhfMneSF5LtWfomj3vWAznfnecVaje60Ip1REm8W6v3guWbW9qIoMxdg93LCxNK1voi0q_VlbuxMaT4RgqDc4E2txVFAhsr_zsEVzAPLmRbKVBj_9guHPtkAZdahAqLVHGHzkgjAVdPSqIhUrkqr-fBwILjhqcNPUq1GrNHf0x1NTpv70re0TFVI_iw7heE3ks2MqoHrR7tUE",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -5435,53 +5764,6 @@
       "experienceLevel": null
     },
     {
-      "id": "aw-609377",
-      "title": "Bartender",
-      "employer": "SkyCity",
-      "workplace": null,
-      "country": "nz",
-      "city": "Auckland City, N, NZ",
-      "region": null,
-      "roleCategory": "Bartender",
-      "employmentType": "Part-time",
-      "description": "E pā ana ki a SkyCity | About SkyCity\n\nSkyCity is one of New Zealand’s premier entertainment destinations, located in the heart of Auckland’s CBD. We offer a world-class casino, award-winning restaurants and bars, luxury hotels, the iconic Sky Tower, and state of the art event and convention facilities. With nearly 3,000 employees representing over 70 cultures and working across 200+ roles, SkyCity is a vibrant, diverse, and dynamic workplace where there are opportunities for everyone to grow and thrive.\n\nE pā ana ki a Flare Bar | About Flare Bar\n\nLocated in the heart of SkyCity’s Auckland Casino, this sophisticated yet approachable bar is the ultimate spot for stylish evenings and unforgettable moments. With its dazzling interiors, vibrant atmosphere, and a drinks menu that’s second to none, it’s the perfect place to enjoy expertly crafted cocktails before or after the show. Whether you’re a local or a visitor, this venue is all about elevating your night out with a touch of glitz and a whole lot of fun.\n\nMō te Tūranga | About the Role\n\nWe have exciting opportunities for enthusiastic bartenders to join our team at Flare Bar.\n\nAs part of this fast‑paced environment, you’ll showcase your bartending skills, maintain a clean and welcoming bar area, and help guests celebrate, unwind, or enjoy the entertainment around them.\n\nMōu | About You\n\nWe have a few requirements that do need to be met first though, so have a look at this list and see if you tick all the boxes:\n\n* Over 20 years of age (due to Government regulations)\n* Cocktail making experience aswell as Barista experience\n* Able to work a mix of days, nights and weekends\n* Friendly, positive attitude\n* Strong customer service experience\n\nNgā painga | Benefits\n\n* Work with people who care, are driven and energetic\n* A supportive and diverse company culture\n* $2.50 cooked meals in our staff cafeteria (there's some healthy salads as well)\n* Heavily discounted staff car parking and dry cleaning\n* Subsidised medical insurance\n* Career progression\n* Discounts at our outlets\n\nWe can't wait for you to show us your bartending skills so hit the apply button now if you would like to be part of the team!\n\nAt SkyCity, our career opportunities are as diverse as our workforce. We don't just embrace differences; we value and support them. Our hiring is centred on capability and performance, regardless of gender, gender identity, race, origin, age, educational background, disability, or religious beliefs. We're here to empower you to shine. Our willingness to adapt ensures you can chart your path with us! Join us at SkyCity and be extraordinary by being you.\n\nSkyCity takes its commitment to Host Responsibility seriously. Every member of our team, no matter their role, contributes towards SkyCity's culture of customer care.",
-      "salary": null,
-      "postedAt": "2026-11-27T00:00:00.000000Z",
-      "lastCheckedAt": "2026-12-08T06:24:51.000000Z",
-      "sponsorship": {
-        "evidence": "employer-signal",
-        "details": [
-          {
-            "label": "Immigration New Zealand",
-            "detail": "Accredited employer",
-            "source": "https://applywave.app/companies/skycity"
-          }
-        ],
-        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
-      },
-      "relocation": {
-        "evidence": "not-stated",
-        "details": [],
-        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
-      },
-      "source": {
-        "name": "ApplyWave",
-        "listingUrl": "https://nz.indeed.com/viewjob?jk=6fb485180cf90688",
-        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
-        "kind": "register-backed"
-      },
-      "applyUrl": "https://nz.indeed.com/viewjob?jk=6fb485180cf90688",
-      "tags": [
-        "Accredited employer",
-        "Employer signal",
-        "Bartender"
-      ],
-      "score": 75,
-      "active": true,
-      "language": "en",
-      "experienceLevel": null
-    },
-    {
       "id": "aw-431977",
       "title": "Bartender",
       "employer": "Apex Hotels",
@@ -5567,53 +5849,6 @@
       "applyUrl": "https://jobviewtrack.com/v2/rn9qoHJoVRQuhsVwLSO5ZlMHnpWDNkf1mS3Kj1zKfcHxJWQASFNbV9qCDwQ4TncQD4OCLwJH0X7jz-yxSzMGsHgkTZacQJm84qzI4lEOK1FO6tlkVvRaCprbfgv3cidlN3Lz1PIn9d0WHnzvFA8X2L91DSeF-xBoCaqVScNuPL643wf6HIrUR-daSHPX6rNqAmVz5_PD2AqykZZPXW0tQC6VoITUQyW5M7HdK7qYKI4",
       "tags": [
         "Skilled Worker, A rating",
-        "Employer signal",
-        "Bartender"
-      ],
-      "score": 75,
-      "active": true,
-      "language": "en",
-      "experienceLevel": null
-    },
-    {
-      "id": "aw-633961",
-      "title": "Bartender",
-      "employer": "Star Group",
-      "workplace": null,
-      "country": "nz",
-      "city": "Auckland City, N, NZ",
-      "region": null,
-      "roleCategory": "Bartender",
-      "employmentType": "Not stated",
-      "description": "Experience the vibrant beachfront energy of St Heliers at Moretons, where panoramic views of Rangitoto Island pair perfectly with a warm, neighbourly welcome. It’s a beloved local hub that captures the best of Auckland’s coastal lifestyle.\n\nWe’re on the lookout for a Bartender to join our crew and bring plenty of personality, energy and passion to the bar. If you love creating great experiences, enjoy getting to know your customers and can bring a positive attitude to every shift, we’d love to hear from you.\n\nYou’ll be right amongst the action, serving up customer favourites, pouring the perfect pint, mixing quality drinks and making sure everyone who pulls up a seat at the bar feels welcome. We’re after someone who can keep their cool when things get busy, works well as part of a team and knows how to have a bit of fun while still delivering great service.\n\nExperience counts too. Ideally, you’ll have at least one year’s experience in a busy hospitality venue, be confident working behind the bar and know how to thrive when the pace picks up. Most importantly, you’ll bring a strong work ethic, a great attitude and a genuine passion for hospitality.\n\nIf you’re an absolute legend behind the bar, enjoy brightening people’s days and want to work with a great crew in one of Auckland’s best beachfront spots, Moretons could be the place for you!",
-      "salary": null,
-      "postedAt": "2026-11-29T00:00:00.000000Z",
-      "lastCheckedAt": "2026-12-10T07:56:33.000000Z",
-      "sponsorship": {
-        "evidence": "employer-signal",
-        "details": [
-          {
-            "label": "Immigration New Zealand",
-            "detail": "Accredited employer",
-            "source": "https://applywave.app/companies/star-group"
-          }
-        ],
-        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
-      },
-      "relocation": {
-        "evidence": "not-stated",
-        "details": [],
-        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
-      },
-      "source": {
-        "name": "ApplyWave",
-        "listingUrl": "https://nz.indeed.com/viewjob?jk=93e26247f0ea06bf",
-        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
-        "kind": "register-backed"
-      },
-      "applyUrl": "https://nz.indeed.com/viewjob?jk=93e26247f0ea06bf",
-      "tags": [
-        "Accredited employer",
         "Employer signal",
         "Bartender"
       ],
@@ -6386,8 +6621,8 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
-      "postedAt": "2026-12-16T05:21:30.000000Z",
-      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
+      "postedAt": "2026-12-16T03:20:29.000000Z",
+      "lastCheckedAt": "2026-12-31T08:54:27.000000Z",
       "sponsorship": {
         "evidence": "employer-signal",
         "details": [
@@ -6406,11 +6641,11 @@
       },
       "source": {
         "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/Gis0kL11d5YrDNiifCXDszbRDNieOqO-dXd1WOVpilKE8KtPo79zHZsPHxy7WasPmxrPtq_7jSQwOJfCPL9NTkb7-llgCq_abyC3yqmLPGX2GP8ilZM_oN3AO5UobWYhZyH2cx5SSHvaXu0o3LRyBFXyOLkEP0ZAW_cNWVMH5L3YLpnsRM-qHLrQVxnHbrWnuYuzUzUb5DT2-2F8LUnjebB82F9HVvfvbf62TGH-0go",
+        "listingUrl": "https://jobviewtrack.com/v2/KnruzmvVk5RCDdXAKSkmDpkWS8OzL2ykO2H3oMad5LsSc_TFhMsUSH1URynWutZ1vX_RnoFBJPAwwDlyKhNt1E_F_2vpNmTG-k38PIQzz1V3ePSEzusUxpSR5iWZ1sBywAf74SKDaVscu0LPlLRc0CPs7xeHus4n93bsAKcnFsqxKdnLhmcXrdwvlxdc9h9W36Xmtsfwm_oPCSwKMilh2tf3PmtnnDXKOwfz66ePrh4",
         "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
         "kind": "register-backed"
       },
-      "applyUrl": "https://jobviewtrack.com/v2/Gis0kL11d5YrDNiifCXDszbRDNieOqO-dXd1WOVpilKE8KtPo79zHZsPHxy7WasPmxrPtq_7jSQwOJfCPL9NTkb7-llgCq_abyC3yqmLPGX2GP8ilZM_oN3AO5UobWYhZyH2cx5SSHvaXu0o3LRyBFXyOLkEP0ZAW_cNWVMH5L3YLpnsRM-qHLrQVxnHbrWnuYuzUzUb5DT2-2F8LUnjebB82F9HVvfvbf62TGH-0go",
+      "applyUrl": "https://jobviewtrack.com/v2/KnruzmvVk5RCDdXAKSkmDpkWS8OzL2ykO2H3oMad5LsSc_TFhMsUSH1URynWutZ1vX_RnoFBJPAwwDlyKhNt1E_F_2vpNmTG-k38PIQzz1V3ePSEzusUxpSR5iWZ1sBywAf74SKDaVscu0LPlLRc0CPs7xeHus4n93bsAKcnFsqxKdnLhmcXrdwvlxdc9h9W36Xmtsfwm_oPCSwKMilh2tf3PmtnnDXKOwfz66ePrh4",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -6606,6 +6841,53 @@
       "applyUrl": "https://au.indeed.com/viewjob?jk=ba81760eea62378d",
       "tags": [
         "Accredited sponsor",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 74,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-431977",
+      "title": "Bartender",
+      "employer": "Apex Hotels",
+      "workplace": null,
+      "country": "uk",
+      "city": "Bath",
+      "region": null,
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-16T05:21:30.000000Z",
+      "lastCheckedAt": "2026-12-30T09:02:02.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/apex-hotels-limited"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/Gis0kL11d5YrDNiifCXDszbRDNieOqO-dXd1WOVpilKE8KtPo79zHZsPHxy7WasPmxrPtq_7jSQwOJfCPL9NTkb7-llgCq_abyC3yqmLPGX2GP8ilZM_oN3AO5UobWYhZyH2cx5SSHvaXu0o3LRyBFXyOLkEP0ZAW_cNWVMH5L3YLpnsRM-qHLrQVxnHbrWnuYuzUzUb5DT2-2F8LUnjebB82F9HVvfvbf62TGH-0go",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/Gis0kL11d5YrDNiifCXDszbRDNieOqO-dXd1WOVpilKE8KtPo79zHZsPHxy7WasPmxrPtq_7jSQwOJfCPL9NTkb7-llgCq_abyC3yqmLPGX2GP8ilZM_oN3AO5UobWYhZyH2cx5SSHvaXu0o3LRyBFXyOLkEP0ZAW_cNWVMH5L3YLpnsRM-qHLrQVxnHbrWnuYuzUzUb5DT2-2F8LUnjebB82F9HVvfvbf62TGH-0go",
+      "tags": [
+        "Skilled Worker, A rating",
         "Employer signal",
         "Bartender"
       ],
@@ -10876,6 +11158,100 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
+      "postedAt": "2026-11-30T23:58:49.000000Z",
+      "lastCheckedAt": "2026-12-31T07:34:21.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Immigration New Zealand",
+            "detail": "Accredited employer",
+            "source": "https://applywave.app/companies/skyline-queenstown"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/vI7gZFa0F6XJqp2zaMFxFW1t8cSnDXnRphwd60UcMaHRIqmLhuFIQLeRy5ju9nOebca6vjdRP5a8tkRnmeZHCYKFJ3Lk-q1ExlTccHuE3R--YQ0Buc_RfGE650xtWNrhe0YUFgbs3kabn1RMg-RwNKEBP68ESBe1Pdy1pPh66w0cZespB2EcYEMcsf3q7xfSb70gncuZ1g-pWjffVk-PpxOE30M_wEFAJtaQEaQHhGY",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/vI7gZFa0F6XJqp2zaMFxFW1t8cSnDXnRphwd60UcMaHRIqmLhuFIQLeRy5ju9nOebca6vjdRP5a8tkRnmeZHCYKFJ3Lk-q1ExlTccHuE3R--YQ0Buc_RfGE650xtWNrhe0YUFgbs3kabn1RMg-RwNKEBP68ESBe1Pdy1pPh66w0cZespB2EcYEMcsf3q7xfSb70gncuZ1g-pWjffVk-PpxOE30M_wEFAJtaQEaQHhGY",
+      "tags": [
+        "Accredited employer",
+        "Employer signal",
+        "Bartender"
+      ],
+      "score": 70,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-557025",
+      "title": "Cocktail Bartender - QT Queenstown",
+      "employer": "EVT",
+      "workplace": null,
+      "country": "nz",
+      "city": "Queenstown, Otago",
+      "region": null,
+      "roleCategory": "Cocktail Bartender / Mixologist",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-11-17T06:21:49.000000Z",
+      "lastCheckedAt": "2026-12-31T08:55:57.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Immigration New Zealand",
+            "detail": "Accredited employer",
+            "source": "https://applywave.app/companies/energy-vets-taranaki-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/NlyVUj2BuQytluwIdTAYuRNcRxigkTyQ4jLgP9iuFwRt-68y5iclA7KbDzFyUo4B3kN6nvRDchq6-ntbHUQyLAXqEzrQ9j-t579FcGWMQO9ztlA3sbEQfGxKFl4KEIERNAGBtRQr2LzZXaDZB2kt8NURkNBts0hR4Hu_qSyv4x7pfQCjI6O_WGYf5gasHaeWf6tqrNEFd2k-KVrIY-tS2VeX3aJsFD7OhV88-idFwSA",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/NlyVUj2BuQytluwIdTAYuRNcRxigkTyQ4jLgP9iuFwRt-68y5iclA7KbDzFyUo4B3kN6nvRDchq6-ntbHUQyLAXqEzrQ9j-t579FcGWMQO9ztlA3sbEQfGxKFl4KEIERNAGBtRQr2LzZXaDZB2kt8NURkNBts0hR4Hu_qSyv4x7pfQCjI6O_WGYf5gasHaeWf6tqrNEFd2k-KVrIY-tS2VeX3aJsFD7OhV88-idFwSA",
+      "tags": [
+        "Accredited employer",
+        "Employer signal",
+        "Cocktail Bartender / Mixologist"
+      ],
+      "score": 70,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-638558",
+      "title": "Food & Beverage Attendant (Bartender)",
+      "employer": "Skyline Queenstown",
+      "workplace": null,
+      "country": "nz",
+      "city": "Queenstown",
+      "region": "Otago",
+      "roleCategory": "Bartender",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
       "postedAt": "2026-11-30T23:24:45.000000Z",
       "lastCheckedAt": "2026-12-30T08:11:32.000000Z",
       "sponsorship": {
@@ -13018,8 +13394,8 @@
     }
   ],
   "stats": {
-    "total": 273,
-    "sponsorSignals": 269,
+    "total": 281,
+    "sponsorSignals": 277,
     "confirmedSponsorship": 6,
     "confirmedRelocation": 4,
     "discovery": 1
