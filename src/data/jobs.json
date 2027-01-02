@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:48:49+00:00",
+  "generatedAt": "2027-01-02T12:26:18+00:00",
   "jobs": [
     {
       "id": "curated-jumeirah-dubai-lead-mixologist",
@@ -512,19 +512,19 @@
       "experienceLevel": "Mid-Senior"
     },
     {
-      "id": "aw-792199",
+      "id": "aw-811425",
       "title": "Head Bartender",
       "employer": "Mitchells & Butlers",
       "workplace": null,
       "country": "uk",
-      "city": "Bristol, UK",
+      "city": "Birmingham, UK",
       "region": null,
       "roleCategory": "Head Bartender",
       "employmentType": "Full-time",
       "description": "",
       "salary": null,
-      "postedAt": "2026-12-28T00:00:00.000000Z",
-      "lastCheckedAt": "2026-12-29T09:07:56.000000Z",
+      "postedAt": "2027-01-02T00:00:00.000000Z",
+      "lastCheckedAt": "2027-01-02T08:37:52.000000Z",
       "sponsorship": {
         "evidence": "employer-signal",
         "details": [
@@ -543,11 +543,58 @@
       },
       "source": {
         "name": "ApplyWave",
-        "listingUrl": "https://www.reed.co.uk/jobs/head-bartender/57714051",
+        "listingUrl": "https://www.reed.co.uk/jobs/head-bartender/57727486",
         "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
         "kind": "register-backed"
       },
-      "applyUrl": "https://www.reed.co.uk/jobs/head-bartender/57714051",
+      "applyUrl": "https://www.reed.co.uk/jobs/head-bartender/57727486",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Head Bartender"
+      ],
+      "score": 80,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-811426",
+      "title": "Part Time Head Bartender",
+      "employer": "Mitchells & Butlers",
+      "workplace": null,
+      "country": "uk",
+      "city": "Coventry, UK",
+      "region": null,
+      "roleCategory": "Head Bartender",
+      "employmentType": "Full-time",
+      "description": "",
+      "salary": null,
+      "postedAt": "2027-01-02T00:00:00.000000Z",
+      "lastCheckedAt": "2027-01-02T08:37:52.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/mitchells-butlers-plc"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://www.reed.co.uk/jobs/part-time-head-bartender/57727410",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://www.reed.co.uk/jobs/part-time-head-bartender/57727410",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -595,6 +642,53 @@
         "kind": "register-backed"
       },
       "applyUrl": "https://job-boards.greenhouse.io/convene/jobs/8500544",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Head Bartender"
+      ],
+      "score": 80,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-792199",
+      "title": "Head Bartender",
+      "employer": "Mitchells & Butlers",
+      "workplace": null,
+      "country": "uk",
+      "city": "Bristol, UK",
+      "region": null,
+      "roleCategory": "Head Bartender",
+      "employmentType": "Full-time",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-28T00:00:00.000000Z",
+      "lastCheckedAt": "2026-12-29T09:07:56.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/mitchells-butlers-plc"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://www.reed.co.uk/jobs/head-bartender/57714051",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://www.reed.co.uk/jobs/head-bartender/57714051",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -1039,53 +1133,6 @@
       "experienceLevel": null
     },
     {
-      "id": "aw-802556",
-      "title": "Restaurant & Bar Manager",
-      "employer": "Perle Hotels",
-      "workplace": null,
-      "country": "uk",
-      "city": "Oban, Argyll and Bute",
-      "region": null,
-      "roleCategory": "Bar Manager / Supervisor",
-      "employmentType": "Not stated",
-      "description": "",
-      "salary": null,
-      "postedAt": "2026-12-28T23:03:52.000000Z",
-      "lastCheckedAt": "2027-01-01T07:16:25.000000Z",
-      "sponsorship": {
-        "evidence": "employer-signal",
-        "details": [
-          {
-            "label": "UK Home Office register",
-            "detail": "Skilled Worker, A rating",
-            "source": "https://applywave.app/companies/perle-hotels-ltd"
-          }
-        ],
-        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
-      },
-      "relocation": {
-        "evidence": "not-stated",
-        "details": [],
-        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
-      },
-      "source": {
-        "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/4yob7cPOqCxI6cHmiH3a_UMkTAxOQszJnsmlJi16g7O6pZq_saGNfZJWLcOadesFA9BYTWHqBZljpN5DE5lq_BzB4LyIDnZ5pS4eUI13dVXe7zNac64FNWM5F5HsD6BDRoZKFOfiF6DumXT-_Zpv8qU5FGQYnszvwBHa7blYKk7qtmx0FWqiqeGyOrAAJfCLnPGB4AWlXwm0DTVM_K9C-EAfb-vp9voqcolNhwRxTdY",
-        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
-        "kind": "register-backed"
-      },
-      "applyUrl": "https://jobviewtrack.com/v2/4yob7cPOqCxI6cHmiH3a_UMkTAxOQszJnsmlJi16g7O6pZq_saGNfZJWLcOadesFA9BYTWHqBZljpN5DE5lq_BzB4LyIDnZ5pS4eUI13dVXe7zNac64FNWM5F5HsD6BDRoZKFOfiF6DumXT-_Zpv8qU5FGQYnszvwBHa7blYKk7qtmx0FWqiqeGyOrAAJfCLnPGB4AWlXwm0DTVM_K9C-EAfb-vp9voqcolNhwRxTdY",
-      "tags": [
-        "Skilled Worker, A rating",
-        "Employer signal",
-        "Bar Manager / Supervisor"
-      ],
-      "score": 79,
-      "active": true,
-      "language": "en",
-      "experienceLevel": null
-    },
-    {
       "id": "aw-809016",
       "title": "Bar Manager",
       "employer": "Star Group",
@@ -1124,6 +1171,53 @@
       "applyUrl": "https://nz.indeed.com/viewjob?jk=b7b2504503ba852a",
       "tags": [
         "Accredited employer",
+        "Employer signal",
+        "Bar Manager / Supervisor"
+      ],
+      "score": 79,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-802556",
+      "title": "Restaurant & Bar Manager",
+      "employer": "Perle Hotels",
+      "workplace": null,
+      "country": "uk",
+      "city": "Oban, Argyll and Bute",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-28T23:03:52.000000Z",
+      "lastCheckedAt": "2027-01-01T07:16:25.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/perle-hotels-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/4yob7cPOqCxI6cHmiH3a_UMkTAxOQszJnsmlJi16g7O6pZq_saGNfZJWLcOadesFA9BYTWHqBZljpN5DE5lq_BzB4LyIDnZ5pS4eUI13dVXe7zNac64FNWM5F5HsD6BDRoZKFOfiF6DumXT-_Zpv8qU5FGQYnszvwBHa7blYKk7qtmx0FWqiqeGyOrAAJfCLnPGB4AWlXwm0DTVM_K9C-EAfb-vp9voqcolNhwRxTdY",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/4yob7cPOqCxI6cHmiH3a_UMkTAxOQszJnsmlJi16g7O6pZq_saGNfZJWLcOadesFA9BYTWHqBZljpN5DE5lq_BzB4LyIDnZ5pS4eUI13dVXe7zNac64FNWM5F5HsD6BDRoZKFOfiF6DumXT-_Zpv8qU5FGQYnszvwBHa7blYKk7qtmx0FWqiqeGyOrAAJfCLnPGB4AWlXwm0DTVM_K9C-EAfb-vp9voqcolNhwRxTdY",
+      "tags": [
+        "Skilled Worker, A rating",
         "Employer signal",
         "Bar Manager / Supervisor"
       ],
@@ -1647,6 +1741,53 @@
       "score": 78,
       "active": true,
       "language": null,
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-802556",
+      "title": "Restaurant & Bar Manager",
+      "employer": "Perle Hotels",
+      "workplace": null,
+      "country": "uk",
+      "city": "Oban, Argyll and Bute",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-28T23:26:17.000000Z",
+      "lastCheckedAt": "2027-01-02T07:00:12.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/perle-hotels-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/3jaoq_QhxCBxTIqdfhWtQBWX-jp_-OyfpGIQ-8ZKYtOEUy2nyYfSUjJrxW93OqT9SH5yZuUOY45lwBkfitoU0VTOZZ-W74L_RpEqea5XTcWouUxWIj_nZrp2ierXfSWofXrOM23igOk6yEM47lKJPAMvoOb45uBLZbMAwIfp0KIlOlYy5g72m7-_-VgOEHEPOld9BetWiAEAN41F8EpOGx9s3ALI-j_kC2xTiQLi3Uk",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/3jaoq_QhxCBxTIqdfhWtQBWX-jp_-OyfpGIQ-8ZKYtOEUy2nyYfSUjJrxW93OqT9SH5yZuUOY45lwBkfitoU0VTOZZ-W74L_RpEqea5XTcWouUxWIj_nZrp2ierXfSWofXrOM23igOk6yEM47lKJPAMvoOb45uBLZbMAwIfp0KIlOlYy5g72m7-_-VgOEHEPOld9BetWiAEAN41F8EpOGx9s3ALI-j_kC2xTiQLi3Uk",
+      "tags": [
+        "Skilled Worker, A rating",
+        "Employer signal",
+        "Bar Manager / Supervisor"
+      ],
+      "score": 78,
+      "active": true,
+      "language": "en",
       "experienceLevel": null
     },
     {
@@ -4125,8 +4266,8 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
-      "postedAt": "2026-12-18T01:52:23.000000Z",
-      "lastCheckedAt": "2027-01-01T07:16:26.000000Z",
+      "postedAt": "2026-12-17T23:36:21.000000Z",
+      "lastCheckedAt": "2027-01-02T07:00:12.000000Z",
       "sponsorship": {
         "evidence": "employer-signal",
         "details": [
@@ -4145,11 +4286,11 @@
       },
       "source": {
         "name": "ApplyWave",
-        "listingUrl": "https://jobviewtrack.com/v2/oBdiTFLTBEcyam0H-GMmt_Ckdn1XXmw4BjbC6-Ee2Gb6EQhFVF0xvggJ0tSWZ4GcW-H00EAM-a2TXI1wAp6DS_lR8lmTVQQ2n3AZMqzsimzuq2sBkm776bSPTof-yIuwVOIo6GHPv8T-FgAR45f5okLSkHjzhg2dg_8yxrN9ll4Lan9rrP1RAnt7Dcg9fJXsjqGNxDQFMuQjECt4eM9VXj1ffkOazUkNi9IdpntF-yY",
+        "listingUrl": "https://jobviewtrack.com/v2/9_g3ARjVKBt3YDM-bSIhj0LXyjZi1PNKAtS_uXy058KGoIxNHlgmlGJHEV6IPuqPY5q9FseQrTc4Bk00mkTSNds4VNyk9Ss_KP5K_W9Bcv-dJVpOOO1bgmtA7SMWNxlZnVVC0kCoLgzW2Gpsk2TNT9oE0RG2Bi3lve2sIjy-EADQcSXvofPiMoJyvGy4AxyiNUKy4WttA6YIdjz9xoXokEkxFpukZ3Zn2orRM-Sb-N8",
         "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
         "kind": "register-backed"
       },
-      "applyUrl": "https://jobviewtrack.com/v2/oBdiTFLTBEcyam0H-GMmt_Ckdn1XXmw4BjbC6-Ee2Gb6EQhFVF0xvggJ0tSWZ4GcW-H00EAM-a2TXI1wAp6DS_lR8lmTVQQ2n3AZMqzsimzuq2sBkm776bSPTof-yIuwVOIo6GHPv8T-FgAR45f5okLSkHjzhg2dg_8yxrN9ll4Lan9rrP1RAnt7Dcg9fJXsjqGNxDQFMuQjECt4eM9VXj1ffkOazUkNi9IdpntF-yY",
+      "applyUrl": "https://jobviewtrack.com/v2/9_g3ARjVKBt3YDM-bSIhj0LXyjZi1PNKAtS_uXy058KGoIxNHlgmlGJHEV6IPuqPY5q9FseQrTc4Bk00mkTSNds4VNyk9Ss_KP5K_W9Bcv-dJVpOOO1bgmtA7SMWNxlZnVVC0kCoLgzW2Gpsk2TNT9oE0RG2Bi3lve2sIjy-EADQcSXvofPiMoJyvGy4AxyiNUKy4WttA6YIdjz9xoXokEkxFpukZ3Zn2orRM-Sb-N8",
       "tags": [
         "Skilled Worker, A rating",
         "Employer signal",
@@ -4251,6 +4392,53 @@
       "applyUrl": "https://www.seek.co.nz/job/96099869",
       "tags": [
         "Accredited employer",
+        "Employer signal",
+        "Bar Manager / Supervisor"
+      ],
+      "score": 76,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-739941",
+      "title": "Restaurant & Bar Manager",
+      "employer": "De Vere",
+      "workplace": null,
+      "country": "uk",
+      "city": "Chesham, Buckinghamshire",
+      "region": null,
+      "roleCategory": "Bar Manager / Supervisor",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
+      "postedAt": "2026-12-18T01:52:23.000000Z",
+      "lastCheckedAt": "2027-01-01T07:16:26.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "UK Home Office register",
+            "detail": "Skilled Worker, A rating",
+            "source": "https://applywave.app/companies/de-vere-care-partnership-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/oBdiTFLTBEcyam0H-GMmt_Ckdn1XXmw4BjbC6-Ee2Gb6EQhFVF0xvggJ0tSWZ4GcW-H00EAM-a2TXI1wAp6DS_lR8lmTVQQ2n3AZMqzsimzuq2sBkm776bSPTof-yIuwVOIo6GHPv8T-FgAR45f5okLSkHjzhg2dg_8yxrN9ll4Lan9rrP1RAnt7Dcg9fJXsjqGNxDQFMuQjECt4eM9VXj1ffkOazUkNi9IdpntF-yY",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/uk?search=Bar%20Manager",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/oBdiTFLTBEcyam0H-GMmt_Ckdn1XXmw4BjbC6-Ee2Gb6EQhFVF0xvggJ0tSWZ4GcW-H00EAM-a2TXI1wAp6DS_lR8lmTVQQ2n3AZMqzsimzuq2sBkm776bSPTof-yIuwVOIo6GHPv8T-FgAR45f5okLSkHjzhg2dg_8yxrN9ll4Lan9rrP1RAnt7Dcg9fJXsjqGNxDQFMuQjECt4eM9VXj1ffkOazUkNi9IdpntF-yY",
+      "tags": [
+        "Skilled Worker, A rating",
         "Employer signal",
         "Bar Manager / Supervisor"
       ],
@@ -11628,6 +11816,53 @@
       "employmentType": "Not stated",
       "description": "",
       "salary": null,
+      "postedAt": "2026-11-17T03:07:54.000000Z",
+      "lastCheckedAt": "2027-01-02T08:45:47.000000Z",
+      "sponsorship": {
+        "evidence": "employer-signal",
+        "details": [
+          {
+            "label": "Immigration New Zealand",
+            "detail": "Accredited employer",
+            "source": "https://applywave.app/companies/energy-vets-taranaki-ltd"
+          }
+        ],
+        "note": "Employer-level evidence only. Ask whether this exact role will be sponsored and pass the required job or nomination checks."
+      },
+      "relocation": {
+        "evidence": "not-stated",
+        "details": [],
+        "note": "Employer-paid relocation is not stated. Ask for a written cost breakdown before accepting."
+      },
+      "source": {
+        "name": "ApplyWave",
+        "listingUrl": "https://jobviewtrack.com/v2/COVfbNSsteyYw6rqKX32NmLjXncB-DXZMazIiLVVGzodfPe6lLV8zadtB1pNgDZyc0ws9UAa5XqDutMy73sIo64xqJl-VcivAaVSid5w8fqcHe6e8dDYIqE5yJT8BWfp14L8aGGDnN12L4IAqjgAY3_aYJk2qen8Cgq-HmI7R3NerxbSbYCGJ2qWO8h8xFGtYpyxZ7S2IQRinB3eHWdIiJSPVNI-_uQWu9-misLVxKA",
+        "discoveryUrl": "https://applywave.app/visa-sponsorship-jobs/nz?search=Bartender",
+        "kind": "register-backed"
+      },
+      "applyUrl": "https://jobviewtrack.com/v2/COVfbNSsteyYw6rqKX32NmLjXncB-DXZMazIiLVVGzodfPe6lLV8zadtB1pNgDZyc0ws9UAa5XqDutMy73sIo64xqJl-VcivAaVSid5w8fqcHe6e8dDYIqE5yJT8BWfp14L8aGGDnN12L4IAqjgAY3_aYJk2qen8Cgq-HmI7R3NerxbSbYCGJ2qWO8h8xFGtYpyxZ7S2IQRinB3eHWdIiJSPVNI-_uQWu9-misLVxKA",
+      "tags": [
+        "Accredited employer",
+        "Employer signal",
+        "Cocktail Bartender / Mixologist"
+      ],
+      "score": 70,
+      "active": true,
+      "language": "en",
+      "experienceLevel": null
+    },
+    {
+      "id": "aw-557025",
+      "title": "Cocktail Bartender - QT Queenstown",
+      "employer": "EVT",
+      "workplace": null,
+      "country": "nz",
+      "city": "Queenstown, Otago",
+      "region": null,
+      "roleCategory": "Cocktail Bartender / Mixologist",
+      "employmentType": "Not stated",
+      "description": "",
+      "salary": null,
       "postedAt": "2026-11-17T02:29:38.000000Z",
       "lastCheckedAt": "2027-01-01T08:48:04.000000Z",
       "sponsorship": {
@@ -13864,8 +14099,8 @@
     }
   ],
   "stats": {
-    "total": 291,
-    "sponsorSignals": 287,
+    "total": 296,
+    "sponsorSignals": 292,
     "confirmedSponsorship": 6,
     "confirmedRelocation": 4,
     "discovery": 1
